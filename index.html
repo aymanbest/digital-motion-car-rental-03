@@ -1,0 +1,1619 @@
+<!doctype html>
+<!--
+  Free website template by 8B: https://8b.com/templates/vernis/
+  Source: https://github.com/8bsite/car-detailing-website-template
+  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
+  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
+  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
+-->
+<html lang="en">
+<head>
+    <!-- Digital Motion demonstration website -->
+    <meta name="robots" content="noindex, nofollow" data-dm-demo>
+    <script src="dm/dm-config.js"></script>
+    <script src="dm/dm-demo.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vernis — Paint correction, ceramic coating and interior care in Manchester · Demo by Digital Motion</title>
+<meta name="description" content="Vernis is a detail studio in Ancoats, Manchester: paint correction, ceramic coating and interior care, one car at a time, with paint readings on every panel.">
+<meta name="generator" content="8B Templates">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vernis — Paint correction, ceramic coating and interior care in Manchester">
+<meta property="og:description" content="Vernis is a detail studio in Ancoats, Manchester: paint correction, ceramic coating and interior care, one car at a time, with paint readings on every panel.">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%230f0f0f'%2F%3E%3Ctext%20x%3D'32'%20y%3D'45'%20font-family%3D'Arial%2CHelvetica%2Csans-serif'%20font-size%3D'38'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23ededed'%3EV%3C%2Ftext%3E%3C%2Fsvg%3E" data-8b-placeholder="favicon">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/tiktoksans/v8/70luu7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhggMrrhDPeNAHtMV7v5dBNB5M.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=gyBUhwUxId8gMGYQMKR3pzfaWI_RnONalrErE8iusq2KknuONBW4zoHO&skey=70a816dcd17c8a3c&v=v5) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=gyBUhwUxId8gMGYQMKR3pzfaWI_RnONalrErE8iusq2KknuONBy4zoHO&skey=70a816dcd17c8a3c&v=v5) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=gyBUhwUxId8gMGYQMKR3pzfaWI_RnONalrErE8iusq2KknuONBe4zoHO&skey=70a816dcd17c8a3c&v=v5) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=gyBUhwUxId8gMGYQMKR3pzfaWI_RnONalrErE8iusq2KknuONBa4zoHO&skey=70a816dcd17c8a3c&v=v5) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=gyBUhwUxId8gMGYQMKR3pzfaWI_RnONalrErE8iusq2KknuONBi4zg&skey=70a816dcd17c8a3c&v=v5) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCdG0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* armenian */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCYW0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0308, U+0530-058F, U+2010, U+2024, U+25CC, U+FB13-FB17;
+}
+/* bengali */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCY20AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1;
+}
+/* canadian-aboriginal */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCXm0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+02C7, U+02D8-02D9, U+02DB, U+0307, U+1400-167F, U+18B0-18F5, U+25CC, U+11AB0-11ABF;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCfG0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCdW0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCcG0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
+}
+/* ethiopic */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCYG0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+030E, U+1200-1399, U+2D80-2DDE, U+AB01-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE;
+}
+/* georgian */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCbm0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0589, U+10A0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D2F, U+2E31;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCfW0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCcm0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* gujarati */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCam0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0951-0952, U+0964-0965, U+0A80-0AFF, U+200C-200D, U+20B9, U+25CC, U+A830-A839;
+}
+/* gurmukhi */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCUm0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0951-0952, U+0964-0965, U+0A01-0A76, U+200C-200D, U+20B9, U+25CC, U+262C, U+A830-A839;
+}
+/* hebrew */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCc20AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+/* kannada */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCa20AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0951-0952, U+0964-0965, U+0B83, U+0C80-0CF3, U+1CD0, U+1CD2-1CD3, U+1CDA, U+1CF2, U+1CF4, U+200C-200D, U+20B9, U+25CC, U+A830-A835;
+}
+/* khmer */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCem0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+1780-17FF, U+19E0-19FF, U+200C-200D, U+25CC;
+}
+/* lao */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCeG0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0E81-0EDF, U+200C-200D, U+25CC;
+}
+/* malayalam */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCaW0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0307, U+0323, U+0951-0952, U+0964-0965, U+0B83, U+0D00-0D7F, U+1CDA, U+1CF2, U+200C-200D, U+20B9, U+25CC, U+A830-A832;
+}
+/* oriya */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCaG0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0951-0952, U+0964-0965, U+0B01-0B77, U+1CDA, U+1CF2, U+200C-200D, U+20B9, U+25CC;
+}
+/* sinhala */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCbG0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0964-0965, U+0D81-0DF4, U+1CF2, U+200C-200D, U+25CC, U+111E1-111F4;
+}
+/* symbols */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCH20AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;
+}
+/* tamil */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCZ20AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0964-0965, U+0B82-0BFA, U+200C-200D, U+20B9, U+25CC;
+}
+/* telugu */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCbW0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0951-0952, U+0964-0965, U+0B83, U+0C00-0C7F, U+1CD5-1CD6, U+1CD8, U+1CDA, U+1CF2, U+200C-200D, U+25CC;
+}
+/* thai */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCZW0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCfm0AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCf20AopQ&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=4UbKrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIMtpj9g6jpk_QovMyISCcW0A&skey=c30756b8cf584a60&v=v76) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 75% 150%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/tiktoksans/v8/70luu7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhggMrrhDPeNAHtMV7v5dBAB5OR2g.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 75% 150%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/tiktoksans/v8/70luu7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhggMrrhDPeNAHtMV7v5dBJB5OR2g.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 75% 150%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/tiktoksans/v8/70luu7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhggMrrhDPeNAHtMV7v5dBOB5OR2g.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 75% 150%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/tiktoksans/v8/70luu7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhggMrrhDPeNAHtMV7v5dBCB5OR2g.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 75% 150%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/tiktoksans/v8/70luu7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhggMrrhDPeNAHtMV7v5dBDB5OR2g.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'TikTok Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 75% 150%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/tiktoksans/v8/70luu7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhggMrrhDPeNAHtMV7v5dBNB5M.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style data-8b-part="layers">
+@layer tokens, base, atoms, layout, sections, scenes;
+</style>
+<style data-8b-part="tokens">
+@layer tokens {
+:root {
+  --color-1: #0f0f0f;
+  --color-2: #ededed;
+  --color-3: #a9aea8;
+  --color-4: #2f382f;
+  --color-5: #545e54;
+  --color-6: #d4cccc;
+  --color-7: #1d1f1d;
+  --color-8: #59523f;
+  --font-1: "TikTok Sans", "TikTok Sans Fallback", Arial, sans-serif;
+  --font-2: "Google Sans", "Google Sans Fallback", Arial, sans-serif;
+  --font-3: "Geist", "Geist Fallback", Arial, sans-serif;
+  --space-1: clamp(20px, 4.4vw, 56px);
+  --space-2: clamp(104px, 13vw, 190px);
+}
+}
+</style>
+<style data-8b-part="base">
+@layer base {
+@font-face { font-family: "TikTok Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 124%; ascent-override: 80.7%; descent-override: 24.2%; line-gap-override: 0%; }
+@font-face { font-family: "Google Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 100.1%; ascent-override: 96.9%; descent-override: 29%; line-gap-override: 0%; }
+@font-face { font-family: "Geist Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 96.2%; ascent-override: 105%; descent-override: 31.2%; line-gap-override: 0%; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-1); color: var(--color-2); font-family: var(--font-2); font-size: 16px; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-transform: none; font-style: normal; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--color-2); outline-offset: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+}
+</style>
+<style data-8b-part="8b-style">
+@property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
+@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+</style>
+<style data-8b-part="system">
+@layer atoms {
+.m-text { font-family: var(--font-2); font-size: 16px; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-transform: none; font-style: normal; }
+
+.m-text-2 { font-family: var(--font-2); font-size: clamp(38px, 5.2vw, 74px); font-weight: 400; line-height: 1.04; letter-spacing: -0.02em; text-transform: none; font-style: normal; }
+
+.m-text-3 { font-family: var(--font-3); font-size: 12px; font-weight: 500; line-height: 1.4; letter-spacing: 0.08em; text-transform: uppercase; font-style: normal; }
+
+.m-text-4 { font-family: var(--font-2); font-size: clamp(21px, 2vw, 28px); font-weight: 400; line-height: 1.25; letter-spacing: -0.01em; text-transform: none; font-style: normal; }
+
+.m-text-5 { font-family: var(--font-1); font-size: 64px; font-weight: 300; font-stretch: 150%; line-height: 0.82; letter-spacing: -0.01em; text-transform: uppercase; font-style: normal; white-space: nowrap; }
+
+.m-text-6 { font-family: var(--font-1); font-size: 48px; font-weight: 300; font-stretch: 150%; line-height: 0.95; letter-spacing: -0.01em; text-transform: none; font-style: normal; white-space: nowrap; }
+
+.m-cap { display: inline-flex; align-items: baseline; gap: 0.6em; font-family: var(--font-3); font-size: 12px; font-weight: 500; line-height: 1.4; letter-spacing: 0.08em; text-transform: uppercase; font-style: normal; color: var(--color-2); }
+.m-cap__bracket, .m-cap__label { display: inline-block; }
+
+.m-tag { display: inline-flex; align-items: center; padding: 7px 10px 6px; background: var(--color-7); color: var(--color-2); font-family: var(--font-3); font-size: 11px; font-weight: 500; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase; font-style: normal; white-space: nowrap; }
+
+.m-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 16px 26px 15px; border: 0; background: var(--color-2); color: var(--color-1); font-family: var(--font-3); font-size: 13px; font-weight: 500; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase; font-style: normal; text-decoration: none; cursor: pointer; overflow: hidden; isolation: isolate; }
+.m-btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-5); border-right: 2px solid var(--color-2); transform: translateX(-101%); transition: transform .55s cubic-bezier(.65, 0, .2, 1); }
+.m-btn__label { position: relative; transition: color .3s .1s; }
+@media (hover: hover) {
+  .m-btn:hover::before { transform: translateX(0); }
+  .m-btn:hover .m-btn__label { color: var(--color-2); }
+}
+.m-btn:focus-visible::before { transform: translateX(0); }
+.m-btn:focus-visible .m-btn__label { color: var(--color-2); }
+
+.m-link { position: relative; display: inline-flex; align-items: baseline; gap: 0.55em; padding: 6px 0; border: 0; background: none; color: inherit; font-family: var(--font-3); font-size: 13px; font-weight: 500; line-height: 1.3; letter-spacing: 0.08em; text-transform: uppercase; font-style: normal; text-decoration: none; cursor: pointer; }
+.m-link::before, .m-link::after { display: inline-block; transition: transform .45s cubic-bezier(.65, 0, .2, 1); }
+.m-link::before { content: "["; }
+.m-link::after { content: "]"; }
+.m-link__label { position: relative; }
+.m-link__label::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .45s cubic-bezier(.65, 0, .2, 1); }
+@media (hover: hover) {
+  .m-link:hover::before { transform: translateX(-5px); }
+  .m-link:hover::after { transform: translateX(5px); }
+  .m-link:hover .m-link__label::after { transform: scaleX(1); }
+}
+.m-link:focus-visible .m-link__label::after { transform: scaleX(1); }
+
+.m-field { display: grid; gap: 8px; font-family: var(--font-3); font-size: 12px; font-weight: 500; line-height: 1.4; letter-spacing: 0.08em; text-transform: uppercase; font-style: normal; color: var(--color-3); }
+.m-field__input { width: 100%; min-height: 48px; padding: 10px 0 11px; border: 0; border-bottom: 1px solid var(--color-5); border-radius: 0; background: transparent; color: var(--color-2); font-family: var(--font-2); font-size: 18px; font-weight: 400; line-height: 1.4; letter-spacing: 0; text-transform: none; color-scheme: dark; }
+.m-field__input:focus-visible { outline: 2px solid var(--color-2); outline-offset: 4px; border-bottom-color: var(--color-2); }
+textarea.m-field__input { min-height: 112px; resize: vertical; }
+}
+</style>
+<style data-8b-part="section:nav">
+@layer sections {
+#nav { position: fixed; inset: 0 0 auto; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 64px; padding: 0 var(--space-1); color: var(--color-2); transition: transform .5s cubic-bezier(.65, 0, .2, 1), background-color .4s; }
+:root #nav:where(#nav:has(> .nav-mark-1):has(> .nav-mark-1.is-in)) { background: color-mix(in srgb, var(--color-1) 90%, transparent); }
+:root #nav:where(#nav[data-8b-hidden]) { transform: translateY(-101%); }
+#nav .nav__logo { font-size: 19px; line-height: 1; color: var(--color-2); text-decoration: none; padding: 8px 0; }
+#nav .nav__list { display: flex; gap: clamp(16px, 2.4vw, 34px); }
+#nav .nav__toggle { display: none; }
+#nav .nav__overlay { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; gap: 32px; padding: 18px var(--space-1) 40px; background: var(--color-1); overflow-y: auto; }
+#nav .nav__overlay[hidden] { display: none; }
+#nav .nav__overlay-top { display: flex; justify-content: space-between; align-items: center; min-height: 28px; }
+#nav .nav__overlay-list { display: grid; gap: 14px; margin-top: 24px; }
+#nav .nav__overlay-list a { color: var(--color-2); text-decoration: none; }
+#nav .nav__overlay-foot { margin-top: auto; color: var(--color-3); }
+@media (max-width: 899.98px) {
+  #nav .nav__list { display: none; }
+  #nav .nav__toggle { display: inline-flex; }
+}
+}
+@layer sections {
+#nav #menu[popover]:not(:popover-open) { display: none; }
+}
+@layer base { #nav :where(#menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
+</style>
+<style data-8b-part="section:opening">
+@layer sections {
+#opening { position: relative; background: var(--color-1); overflow-x: clip; }
+#opening .opening__one { position: relative; z-index: 2; display: grid; grid-template-rows: auto 1fr auto; min-height: 100svh; padding: 92px var(--space-1) 36px; }
+#opening .opening__mark-box { container-type: inline-size; }
+#opening .opening__mark { position: relative; font-size: min(270px, 100cqw / (var(--len) * 0.78)); color: var(--color-3); padding: 0.06em 0 0.04em; transform-origin: 0 0; }
+#opening .opening__shine { position: absolute; inset: 0 auto 0 0; width: 20cqw; overflow: hidden; pointer-events: none; transform: translateX(-20cqw); mask-image: linear-gradient(90deg, transparent, currentColor 42%, currentColor 58%, transparent); }
+#opening .opening__shine-text { display: block; width: 100cqw; padding: 0.06em 0 0.04em; color: var(--color-2); transform: translateX(20cqw); }
+#opening .opening__intro { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: end; align-self: end; padding-top: 48px; }
+#opening .opening__title { grid-column: 1 / span 7; max-width: 12.5em; }
+#opening .opening__side { grid-column: 9 / span 4; display: grid; gap: 28px; }
+#opening .opening__lede { color: var(--color-3); max-width: 34em; }
+#opening .opening__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
+#opening .opening__foot { display: flex; justify-content: space-between; gap: 16px; padding-top: 40px; color: var(--color-3); }
+#opening .opening__two { position: relative; height: 190vh; }
+#opening .opening__stage { position: sticky; top: 0; height: 100vh; display: grid; grid-template-rows: 1fr auto; gap: 26px; padding: 84px var(--space-1) 40px; }
+#opening .opening__frame { position: relative; justify-self: center; align-self: stretch; width: min(100%, (100vh - 250px) * 16 / 9); min-height: 0; container-type: inline-size; }
+#opening .opening__img { width: 100%; height: 100%; object-fit: cover; background: var(--color-7); }
+#opening .opening__statement { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: end; justify-self: center; width: min(100%, (100vh - 250px) * 16 / 9); }
+#opening .opening__claim { grid-column: 1 / span 6; }
+#opening .opening__tiles { display: none; }
+#opening .opening__facts { grid-column: 8 / span 5; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+@media (max-width: 899.98px) {
+  #opening .opening__one { padding: 84px var(--space-1) 28px; }
+  #opening .opening__intro { grid-template-columns: 1fr; row-gap: 24px; }
+  #opening .opening__title, #opening .opening__side { grid-column: 1; }
+  #opening .opening__foot { flex-direction: column; gap: 6px; }
+  #opening .opening__two { height: 175svh; }
+  #opening .opening__stage { height: 100svh; padding: 76px var(--space-1) 28px; gap: 20px; }
+  #opening .opening__frame { width: 100%; }
+  #opening .opening__statement { grid-template-columns: 1fr; row-gap: 14px; width: 100%; }
+  #opening .opening__claim, #opening .opening__facts { grid-column: 1; }
+  #opening .opening__facts { justify-content: flex-start; }
+}
+@keyframes opening-rise { from { clip-path: inset(0 0 100% 0); transform: translateY(18%); } to { clip-path: inset(0 0 0 0); transform: none; } }
+@keyframes opening-up { from { transform: translateY(26px); } to { transform: none; } }
+@keyframes opening-shine { 0% { transform: translateX(-20cqw); } 52%, 100% { transform: translateX(100cqw); } }
+@keyframes opening-shine-text { 0% { transform: translateX(20cqw); } 52%, 100% { transform: translateX(-100cqw); } }
+}
+</style>
+<style data-8b-part="layout">
+</style>
+<style data-8b-part="section:treatments">
+@layer sections {
+#treatments { padding: var(--space-2) var(--space-1); background: var(--color-1); }
+#treatments .treat__head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 26px; margin-bottom: clamp(56px, 7vw, 100px); }
+#treatments .treat__head .m-cap { grid-column: 1 / -1; justify-self: start; }
+#treatments .treat__title { grid-column: 1 / span 7; }
+#treatments .treat__intro { grid-column: 9 / span 4; align-self: end; color: var(--color-3); }
+#treatments .treat__row { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: clamp(28px, 3vw, 40px); padding: clamp(32px, 4vw, 56px) 0 clamp(52px, 6vw, 88px); border-top: 1px solid var(--color-7); }
+#treatments .treat__name-box { grid-column: 1 / -1; container-type: inline-size; }
+#treatments .treat__name { font-size: min(150px, 100cqw / (var(--len) * 0.66)); padding: 0.04em 0 0.06em; }
+#treatments .treat__body { grid-column: 1 / span 6; display: grid; gap: 22px; align-content: start; }
+#treatments .treat__text { color: var(--color-3); max-width: 36em; }
+#treatments .treat__spec { display: flex; flex-wrap: wrap; gap: 20px 56px; margin-top: 6px; }
+#treatments .treat__spec dt { color: var(--color-3); margin-bottom: 6px; }
+#treatments .treat__photo { grid-column: 8 / span 5; aspect-ratio: 4 / 3; overflow: hidden; background: var(--color-7); }
+#treatments .treat__photo img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 899.98px) {
+  #treatments .treat__title, #treatments .treat__intro, #treatments .treat__body, #treatments .treat__photo { grid-column: 1 / -1; }
+}
+}
+</style>
+<style data-8b-part="section:measure">
+@layer sections {
+#measure { padding: var(--space-2) var(--space-1); background: var(--color-4); }
+#measure .measure__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 56px; }
+#measure .measure__head { grid-column: 1 / span 5; position: sticky; top: 104px; align-self: start; display: grid; gap: 24px; }
+#measure .measure__head .m-cap { justify-self: start; }
+#measure .measure__head .m-text { color: var(--color-3); max-width: 30em; }
+#measure .measure__sheet { grid-column: 7 / span 6; position: relative; }
+#measure .measure__legend, #measure .measure__row { display: grid; grid-template-columns: minmax(0, 10em) minmax(0, 1fr) 5.5em; column-gap: 20px; align-items: center; }
+#measure .measure__legend { padding-bottom: 14px; border-bottom: 1px solid var(--color-2); color: var(--color-3); }
+#measure .measure__legend span:last-child, #measure .measure__value { text-align: right; }
+#measure .measure__row { padding: 13px 0 12px; border-bottom: 1px solid var(--color-5); }
+#measure .measure__bar { height: 6px; background: var(--color-7); overflow: hidden; }
+#measure .measure__fill { display: block; height: 100%; background: var(--color-2); transform: scaleX(calc(var(--measure-v, 0) / 240)); transform-origin: 0 50%; }
+#measure .measure__value { font-variant-numeric: tabular-nums; }
+#measure .measure__row--flag { margin-inline: -14px; padding-inline: 14px; background: color-mix(in srgb, var(--color-5) calc(var(--measure-flag, 1) * 100%), transparent); row-gap: 6px; }
+#measure .measure__flag { grid-column: 1 / -1; }
+#measure .measure__foot { margin-top: 22px; color: var(--color-3); }
+#measure .measure__scan { position: absolute; left: -14px; right: -14px; top: 0; height: 2px; background: var(--color-2); opacity: 0; pointer-events: none; }
+@media (max-width: 899.98px) {
+  #measure .measure__head { position: static; grid-column: 1 / -1; }
+  #measure .measure__sheet { grid-column: 1 / -1; }
+  #measure .measure__legend, #measure .measure__row { grid-template-columns: minmax(0, 8.5em) minmax(0, 1fr) 4.8em; column-gap: 12px; }
+}
+}
+</style>
+<style data-8b-part="section:work">
+@layer sections {
+#work { padding: var(--space-2) var(--space-1); background: var(--color-1); overflow-x: clip; }
+#work .work__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: clamp(56px, 7vw, 104px); }
+#work .work__head-text { display: grid; gap: 26px; justify-items: start; }
+#work .work__title { max-width: 11em; }
+#work .work__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: clamp(64px, 9vw, 136px); }
+#work .work__item { display: grid; gap: 14px; align-content: start; }
+#work .work__item:nth-child(5n+1) { grid-column: 1 / span 7; }
+#work .work__item:nth-child(5n+2) { grid-column: 9 / span 4; margin-top: clamp(90px, 15vw, 230px); }
+#work .work__item:nth-child(5n+3) { grid-column: 2 / span 9; }
+#work .work__item:nth-child(5n+4) { grid-column: 1 / span 5; }
+#work .work__item:nth-child(5n+5) { grid-column: 7 / span 6; margin-top: clamp(70px, 10vw, 150px); }
+#work .work__media { position: relative; overflow: hidden; background: var(--color-7); aspect-ratio: 4 / 3; }
+#work .work__item:nth-child(5n+2) .work__media, #work .work__item:nth-child(5n+4) .work__media { aspect-ratio: 1 / 1; }
+#work .work__item:nth-child(5n+3) .work__media { aspect-ratio: 16 / 9; }
+#work .work__media img { width: 100%; height: 100%; object-fit: cover; }
+#work .work__tags { position: absolute; right: 10px; bottom: 10px; z-index: 1; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+#work .work__name { display: flex; align-items: baseline; gap: 12px; margin-top: 8px; }
+#work .work__mark { flex: none; width: 8px; height: 8px; border: 1px solid var(--color-3); transform: translateY(-3px); }
+#work .work__desc { color: var(--color-3); max-width: 34em; padding-left: 20px; }
+@media (max-width: 899.98px) {
+  #work .work__item:nth-child(n) { grid-column: 1 / -1; margin-top: 0; }
+  #work .work__item:nth-child(even) { margin-left: 12vw; }
+}
+}
+</style>
+<style data-8b-part="section:studio">
+@layer sections {
+#studio { padding: var(--space-2) var(--space-1); background: var(--color-4); }
+#studio .studio__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 44px; align-items: center; }
+#studio .studio__photo { grid-column: 1 / span 7; aspect-ratio: 16 / 10; overflow: hidden; background: var(--color-7); }
+#studio .studio__photo img { width: 100%; height: 100%; object-fit: cover; }
+#studio .studio__text { grid-column: 9 / span 4; display: grid; gap: 24px; justify-items: start; }
+#studio .studio__body { color: var(--color-3); }
+#studio .studio__facts { display: grid; gap: 14px; margin-top: 6px; }
+#studio .studio__facts li { display: flex; gap: 14px; align-items: baseline; }
+#studio .studio__marker { flex: none; width: 10px; height: 10px; border: 1px solid var(--color-2); transform: translateY(1px); }
+@media (max-width: 899.98px) {
+  #studio .studio__photo, #studio .studio__text { grid-column: 1 / -1; }
+}
+}
+</style>
+<style data-8b-part="section:process">
+@layer sections {
+#process { padding: var(--space-2) var(--space-1) clamp(72px, 8vw, 120px); background: var(--color-1); }
+#process .process__head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 26px; margin-bottom: clamp(48px, 6vw, 88px); }
+#process .process__head .m-cap { grid-column: 1 / -1; justify-self: start; }
+#process .process__title { grid-column: 1 / span 6; }
+#process .process__intro { grid-column: 8 / span 5; align-self: end; color: var(--color-3); }
+#process .process__days { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: clamp(14px, 1.8vw, 26px); padding-top: 22px; border-top: 1px solid var(--color-7); }
+#process .process__days::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1px; background: var(--color-2); transform: scaleX(var(--process-p, 1)); transform-origin: 0 50%; }
+#process .process__day { display: grid; gap: 10px; align-content: start; }
+#process .process__shot { position: relative; aspect-ratio: 2 / 3; margin-bottom: 12px; overflow: hidden; background: var(--color-7); }
+#process .process__shot img { width: 100%; height: 100%; object-fit: cover; }
+#process .process__dow, #process .process__text { color: var(--color-3); }
+@media (max-width: 899.98px) {
+  #process .process__title, #process .process__intro { grid-column: 1 / -1; }
+  #process .process__days { grid-template-columns: 1fr; row-gap: 36px; }
+  #process .process__day { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); column-gap: 16px; row-gap: 6px; }
+  #process .process__shot { grid-row: 1 / span 3; margin: 0; aspect-ratio: 4 / 5; }
+}
+}
+</style>
+<style data-8b-part="section:reviews">
+@layer sections {
+#reviews { background: color-mix(in srgb, var(--color-8) calc(var(--reviews-shift, 0) * 100%), var(--color-4)); overflow-x: clip; }
+#reviews .reviews__stage { padding: var(--space-2) 0; }
+#reviews .reviews__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; padding: 0 var(--space-1); margin-bottom: clamp(40px, 5vw, 64px); }
+#reviews .reviews__head-text { display: grid; gap: 24px; justify-items: start; }
+#reviews .reviews__track { display: flex; gap: 20px; padding: 0 var(--space-1) 10px; overflow-x: auto; scroll-snap-type: x mandatory; }
+#reviews .reviews__card { flex: 0 0 clamp(272px, 27vw, 360px); scroll-snap-align: start; display: flex; flex-direction: column; justify-content: space-between; gap: 36px; min-height: clamp(280px, 27vw, 330px); padding: 22px 22px 20px; background: var(--color-6); color: var(--color-1); }
+#reviews .reviews__quote { font-size: clamp(18px, 1.45vw, 20px); }
+#reviews .reviews__who { display: grid; gap: 4px; }
+@media (max-width: 899.98px) {
+  #reviews .reviews__card { flex-basis: 78vw; }
+}
+}
+</style>
+<style data-8b-part="section:faq">
+@layer sections {
+#faq { padding: var(--space-2) var(--space-1); background: var(--color-1); }
+#faq .faq__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 40px; }
+#faq .faq__head { grid-column: 1 / span 4; position: sticky; top: 104px; align-self: start; display: grid; gap: 24px; justify-items: start; }
+#faq .faq__list { grid-column: 6 / span 7; border-top: 1px solid var(--color-5); }
+#faq .faq__item { border-bottom: 1px solid var(--color-5); }
+#faq .faq__q { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 22px 0; cursor: pointer; list-style: none; }
+#faq .faq__q::-webkit-details-marker { display: none; }
+#faq .faq__sign { position: relative; flex: none; width: 14px; height: 14px; }
+#faq .faq__sign::before, #faq .faq__sign::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--color-2); transition: transform .45s cubic-bezier(.65, 0, .2, 1); }
+#faq .faq__sign::after { transform: rotate(90deg); }
+#faq .faq__item[open] .faq__sign::after { transform: rotate(0deg); }
+#faq .faq__a { padding: 0 0 26px; max-width: 40em; color: var(--color-3); }
+@media (max-width: 899.98px) {
+  #faq .faq__head { position: static; grid-column: 1 / -1; }
+  #faq .faq__list { grid-column: 1 / -1; }
+}
+}
+</style>
+<style data-8b-part="section:aftercare">
+@layer sections {
+#aftercare { padding: var(--space-2) var(--space-1); background: var(--color-5); overflow-x: clip; }
+#aftercare .care__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 48px; align-items: start; }
+#aftercare .care__text { grid-column: 1 / span 7; display: grid; gap: 34px; justify-items: start; }
+#aftercare .care__statement { font-size: clamp(34px, 4.3vw, 62px); line-height: 1.08; }
+#aftercare .care__rules { display: grid; gap: 12px; }
+#aftercare .care__rules li { display: flex; gap: 14px; align-items: baseline; }
+#aftercare .care__marker { flex: none; width: 10px; height: 10px; border: 1px solid var(--color-2); transform: translateY(1px); }
+#aftercare .care__offer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px; width: 100%; padding-top: 26px; border-top: 1px solid var(--color-2); }
+#aftercare .care__photo { grid-column: 9 / span 4; aspect-ratio: 3 / 4; overflow: hidden; margin-top: clamp(40px, 10vh, 120px); background: var(--color-4); }
+#aftercare .care__photo img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 899.98px) {
+  #aftercare .care__text { grid-column: 1 / -1; }
+  #aftercare .care__photo { grid-column: 2 / -1; margin-top: 0; aspect-ratio: 4 / 3; }
+}
+}
+</style>
+<style data-8b-part="section:contact">
+@layer sections {
+#contact { padding: var(--space-2) var(--space-1); background: var(--color-1); }
+#contact .contact__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 56px; }
+#contact .contact__head { grid-column: 1 / span 7; display: grid; gap: 24px; justify-items: start; }
+#contact .contact__head .m-text { color: var(--color-3); max-width: 34em; }
+#contact .contact__form { grid-column: 1 / span 7; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 24px; }
+#contact .contact__wide { grid-column: 1 / -1; }
+#contact .contact__send { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
+#contact .contact__status { color: var(--color-2); }
+#contact .contact__info { grid-column: 9 / span 4; grid-row: 1 / span 2; align-self: start; position: sticky; top: 104px; display: grid; gap: 28px; padding-top: 6px; }
+#contact .contact__info dt { color: var(--color-3); margin-bottom: 6px; }
+#contact .contact__info .m-link { padding: 2px 0; }
+#contact .contact__info .m-link__label, #contact .contact__info dd { overflow-wrap: anywhere; }
+@media (max-width: 899.98px) {
+  #contact .contact__head, #contact .contact__form, #contact .contact__info { grid-column: 1 / -1; grid-row: auto; }
+  #contact .contact__info { position: static; }
+  #contact .contact__form { grid-template-columns: 1fr; }
+}
+}
+</style>
+<style data-8b-part="section:footer">
+@layer sections {
+#footer { position: relative; padding: clamp(72px, 9vw, 120px) var(--space-1) 32px; background: var(--color-1); border-top: 1px solid var(--color-7); }
+#footer .footer__mark-box { container-type: inline-size; }
+#footer .footer__mark { font-size: min(270px, 100cqw / (var(--len) * 0.78)); color: var(--color-2); padding: 0.06em 0 0.04em; }
+#footer .footer__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 32px; margin-top: clamp(40px, 5vw, 72px); }
+#footer .footer__col { grid-column: span 3; display: grid; gap: 10px; align-content: start; }
+#footer .footer__col p, #footer .footer__col li { color: var(--color-3); }
+#footer .footer__col a { color: var(--color-2); text-decoration: none; }
+#footer .footer__col a.m-link { justify-self: start; padding: 2px 0; }
+#footer .footer__col .m-link__label { overflow-wrap: anywhere; }
+#footer .footer__legal { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 28px; border-top: 1px solid var(--color-7); color: var(--color-3); }
+@media (max-width: 899.98px) {
+  #footer .footer__col { grid-column: span 6; }
+}
+@media (max-width: 519.98px) {
+  #footer .footer__col { grid-column: 1 / -1; }
+}
+}
+</style>
+<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+@property --motion-clarify-x { syntax: '<number>'; inherits: true; initial-value: 100; }
+@property --motion-clarify-line { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --motion-bracket-p { syntax: '<number>'; inherits: true; initial-value: 0; }
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer layout {
+  :where([data-8b-motion~="clarify"]) { position: relative; container-type: inline-size; }
+  :where([data-8b-motion~="clarify"])::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, color-mix(in srgb, var(--color-2) 30%, transparent), color-mix(in srgb, var(--color-3) 22%, transparent)); clip-path: inset(0 0 0 calc(var(--clarify-x, 0) * 1%)); pointer-events: none; }
+  :where([data-8b-motion~="clarify"])::before { content: ""; position: absolute; top: 0; bottom: 0; left: -1px; z-index: 3; width: 2px; background: var(--color-2); opacity: var(--clarify-line, 1); transform: translateX(calc(var(--clarify-x, 0) * 1cqw)); pointer-events: none; }
+}
+@layer scenes {
+html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.0266 18.8%, 0.0456 22.5%, 0.0703 26%, 0.1006 29.3%, 0.1373 32.5%, 0.1745 35.2%, 0.216 37.8%, 0.2638 40.4%, 0.3158 42.9%, 0.3645 45%, 0.4153 47%, 0.462 48.7%, 0.5521 51.8%, 0.6132 54.1%, 0.6753 56.7%, 0.7303 59.3%, 0.7822 62.1%, 0.8285 65%, 0.8689 68%, 0.9034 71.1%, 0.9289 73.9%, 0.9507 76.9%, 0.968 80%, 0.9814 83.3%, 0.9906 86.7%, 0.9965 90.4%, 0.9993 94.5%, 1); }
+[data-8b-motion~="clarify"] { animation-name: motion-clarify---clarify-x, motion-clarify---clarify-line; --clarify-x: var(--motion-clarify-x); --clarify-line: var(--motion-clarify-line); animation-duration: 1.15s, 0.3s; animation-delay: 0s, 1s; animation-timing-function: var(--ease-power2-inout), linear; animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-motion~="clarify"].is-in { animation-play-state: running; }
+@keyframes motion-clarify---clarify-x { 0% { --motion-clarify-x: 0; } 100% { --motion-clarify-x: 100; } }
+@keyframes motion-clarify---clarify-line { 0% { --motion-clarify-line: 1; } 99.998% { --motion-clarify-line: 0.000333; } 100% { --motion-clarify-line: 0; } }
+html { --ease-power3-inout: linear(0, 0 2.5%, 0.0001 5%, 0.0003 7.5%, 0.0008 10%, 0.002 12.5%, 0.004 15%, 0.0075 17.5%, 0.0128 20%, 0.0205 22.5%, 0.0313 25%, 0.0458 27.5%, 0.0648 30%, 0.0893 32.5%, 0.12 35%, 0.1582 37.5%, 0.2048 40%, 0.261 42.5%, 0.3281 45%, 0.4073 47.5%, 0.5 50%, 0.5927 52.5%, 0.672 55%, 0.739 57.5%, 0.7952 60%, 0.8418 62.5%, 0.88 65%, 0.9107 67.5%, 0.9352 70%, 0.9542 72.5%, 0.9688 75%, 0.9795 77.5%, 0.9872 80%, 0.9925 82.5%, 0.996 85%, 0.998 87.5%, 0.9992 90%, 0.9997 92.5%, 1 95%, 1 97.5%, 1); }
+[data-8b-motion~="bracket"] { animation-name: motion-bracket; animation-duration: 0.75s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: backwards; animation-play-state: paused; }
+[data-8b-motion~="bracket"] > .m-cap__label { animation-name: motion-bracket-label; animation-duration: 0.75s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: backwards; animation-play-state: paused; }
+[data-8b-motion~="bracket"].is-in, [data-8b-motion~="bracket"].is-in > .m-cap__label { animation-play-state: running; }
+[data-8b-motion~="bracket"] > .m-cap__bracket:first-child { translate: calc(var(--motion-bracket-p) * (var(--motion-bracket-w, 0px) / 2 - 100% - 0.6em + 6px)) 0; }
+[data-8b-motion~="bracket"] > .m-cap__bracket:last-child { translate: calc(var(--motion-bracket-p) * (100% + 0.6em - 6px - var(--motion-bracket-w, 0px) / 2)) 0; }
+@keyframes motion-bracket { from { --motion-bracket-p: 1; } to { --motion-bracket-p: 0; } }
+@keyframes motion-bracket-label { from { clip-path: inset(0% 50% 0% 50%); } to { clip-path: inset(0% 0% 0% 0%); } }
+[data-8b-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
+}
+}
+</style>
+<style data-8b-part="scene:treatments-focus" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0313 12.5%, 0.0487 15.6%, 0.0699 18.7%, 0.095 21.8%, 0.125 25%, 0.1602 28.3%, 0.201 31.7%, 0.2464 35.1%, 0.2964 38.5%, 0.3478 41.7%, 0.4032 44.9%, 0.4551 47.7%, 0.5713 53.7%, 0.6163 56.2%, 0.6589 58.7%, 0.7066 61.7%, 0.7508 64.7%, 0.7913 67.7%, 0.8295 70.8%, 0.8689 74.4%, 0.9041 78.1%, 0.933 81.7%, 0.9574 85.4%, 0.9758 89%, 0.9893 92.7%, 0.9973 96.3%, 1); --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.0266 18.8%, 0.0456 22.5%, 0.0703 26%, 0.1006 29.3%, 0.1373 32.5%, 0.1745 35.2%, 0.216 37.8%, 0.2638 40.4%, 0.3158 42.9%, 0.3645 45%, 0.4153 47%, 0.462 48.7%, 0.5521 51.8%, 0.6132 54.1%, 0.6753 56.7%, 0.7303 59.3%, 0.7822 62.1%, 0.8285 65%, 0.8689 68%, 0.9034 71.1%, 0.9289 73.9%, 0.9507 76.9%, 0.968 80%, 0.9814 83.3%, 0.9906 86.7%, 0.9965 90.4%, 0.9993 94.5%, 1); }
+#treatments .treat__list > .treat__row { view-timeline: --treatments-item block; view-timeline-inset: 0; }
+#treatments .treat__list > .treat__row > .treat__name-box > .m-text-6 { animation-name: treatments-h3-m-text-6-scale; animation-timeline: --treatments-item; animation-range: cover 8vh cover 66vh; animation-timing-function: linear; animation-fill-mode: both; transform-origin: 0 50%; }
+#treatments .treat__list > .treat__row > .treat__photo { animation-name: treatments-figure-treat-photo-clippath; animation-timeline: --treatments-item; animation-range: cover 8vh cover 66vh; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; }
+#treatments .treat__list > .treat__row > .treat__body { animation-name: treatments-div-treat-body-opacity, treatments-div-treat-body-visibility; animation-timeline: --treatments-item; animation-range: cover 37vh cover 66vh; animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes treatments-h3-m-text-6-scale { 0% { scale: 0.5951 1; } 5% { scale: 0.5978 1; } 10% { scale: 0.606 1; } 15% { scale: 0.6197 1; } 20% { scale: 0.6389 1; } 25% { scale: 0.6634 1; } 30% { scale: 0.6934 1; } 35% { scale: 0.7289 1; } 40% { scale: 0.7671 1; } 45% { scale: 0.8016 1; } 50% { scale: 0.8332 1; } 55% { scale: 0.8648 1; } 60% { scale: 0.8934 1; } 65% { scale: 0.9181 1; } 70% { scale: 0.9397 1; } 75% { scale: 0.9583 1; } 80% { scale: 0.9734 1; } 85% { scale: 0.9851 1; } 90% { scale: 0.9934 1; } 95% { scale: 0.9983 1; } 100% { scale: 1 1; } }
+@keyframes treatments-figure-treat-photo-clippath { 0% { clip-path: inset(0% 38%); } 100% { clip-path: inset(0%); } }
+@keyframes treatments-div-treat-body-opacity { 0% { opacity: 0.25; } 100% { opacity: 1; } }
+@keyframes treatments-div-treat-body-visibility { 0% { visibility: visible; } 100% { visibility: visible; } }
+}
+}
+</style>
+<style data-8b-part="scene:measure-scan" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+@property --measure-scan-p { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --measure-flag { syntax: '<number>'; inherits: true; initial-value: 1; }
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+  #measure .measure__scan { opacity: 1; }
+}
+@layer scenes {
+#measure { timeline-scope: --measure-t1; }
+#measure .measure__rows { view-timeline: --measure-t1 block; view-timeline-inset: 0; }
+#measure .measure__scan { translate: 0px calc(var(--measure-rows-y) - var(--measure-scanline-y) + var(--measure-scan-p) * var(--measure-rows-h)); animation-name: measure-span-measure-scan-p; animation-timeline: --measure-t1; animation-range: cover 14vh cover calc(99.5851% - 61.6846vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+#measure .measure__rows > .measure__row > .measure__bar > .measure__fill { animation-name: measure-span-measure-fill-scale; animation-timeline: --measure-t1; animation-range: cover calc(1.2448% + 8.2988% * var(--i) + 13.0539vh - 6.307vh * var(--i)) cover calc(8.7137% + 8.2987% * var(--i) + 7.3776vh - 6.3071vh * var(--i)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+#measure .measure__rows > .measure__row > .measure__value { animation-name: measure-data-m-text-opacity, measure-data-m-text-visibility; animation-timeline: --measure-t1; animation-range: cover calc(1.6598% + 8.2987% * var(--i) + 12.7386vh - 6.3071vh * var(--i)) cover calc(4.1494% + 8.2987% * var(--i) + 10.8465vh - 6.3071vh * var(--i)); animation-timing-function: linear; animation-fill-mode: both; }
+#measure .measure__row--flag { animation-name: measure-li-measure-row---measure-flag; animation-timeline: --measure-t1; animation-range: cover calc(60.5809% - 32.0415vh) cover calc(63.9004% - 34.5643vh); animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes measure-span-measure-scan-p { 0% { --measure-scan-p: 0; } 100% { --measure-scan-p: 1; } }
+@keyframes measure-span-measure-fill-scale { 0% { scale: 0 1; } 100% { scale: calc(var(--measure-v, 0) / 240) 1; } }
+@keyframes measure-data-m-text-opacity { 0% { opacity: 0.2; } 100% { opacity: 1; } }
+@keyframes measure-data-m-text-visibility { 0% { visibility: visible; } 100% { visibility: visible; } }
+@keyframes measure-li-measure-row---measure-flag { 0% { --measure-flag: 0; } 0.002% { --measure-flag: 0.00025; } 100% { --measure-flag: 1; } }
+}
+}
+</style>
+<style data-8b-part="scene:work-drift" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+#work .work__grid > .work__item, #work .work__grid > article:nth-of-type(3) > .work__media > img { animation-timeline: --work-item; animation-range: cover 0% cover 50%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+#work .work__grid > .work__item { view-timeline: --work-item block; view-timeline-inset: 0; }
+#work .work__grid > article:nth-of-type(3) > .work__media > img { animation-name: work-figure-work-media-img-scale; }
+@keyframes work-article-work-item-translate-d { 0% { translate: 0px var(--work-article-work-item-translate-from-2, -67.5px); } 100% { translate: 0px 0px; } }
+@keyframes work-article-work-item-translate-m { 0% { translate: 0px var(--work-article-work-item-translate-from-2-m, -22.5px); } 100% { translate: 0px 0px; } }
+@keyframes work-figure-work-media-img-scale { 0% { scale: 1.22; } 100% { scale: 1; } }
+@media (min-width: 900px) {
+  #work .work__grid > .work__item { animation-name: work-article-work-item-translate-d; }
+}
+@media (max-width: 899px) {
+  #work .work__grid > .work__item { animation-name: work-article-work-item-translate-m; }
+}
+}
+}
+</style>
+<style data-8b-part="scene:process-week" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+@property --process-p { syntax: '<number>'; inherits: true; initial-value: 1; }
+@property --process-figure-process-shot-tx { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --process-figure-process-shot-ty { syntax: '<number>'; inherits: false; initial-value: 0; }
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+  #process .process__track { height: 250vh; }
+  #process .process__stage { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 40px; }
+}
+}
+@layer scenes {
+#process .process__days > .process__day > .process__shot { z-index: calc(5 + var(--i) * -1); }
+#process .process__days { animation-name: process-ol-process-days---process-p; animation-timeline: --process-t1; animation-timing-function: linear; animation-fill-mode: both; }
+#process .process__days > li:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4), :nth-of-type(5)) > .process__shot { animation-timeline: --process-t1; animation-fill-mode: both; transform: none; }
+#process .process__days > li:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4), :nth-of-type(5)) > .m-text-3, #process .process__days > li:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4), :nth-of-type(5)) > .m-text-4, #process .process__days > li:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4), :nth-of-type(5)) > .m-text { animation-name: process-p-m-text-3-opacity, process-p-m-text-3-visibility; animation-timeline: --process-t1; animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes process-ol-process-days---process-p { 0% { --process-p: 0; } 100% { --process-p: 1; } }
+@keyframes process-figure-process-shot-scale { 0% { scale: 1.05; } 100% { scale: 1; } }
+@keyframes process-figure-process-shot---process-figure-process-shot-tx { 0% { --process-figure-process-shot-tx: 0.99916; } 100% { --process-figure-process-shot-tx: 0; } }
+@keyframes process-figure-process-shot---process-figure-process-shot-tx-2 { 0% { --process-figure-process-shot-tx: 0.99914; } 100% { --process-figure-process-shot-tx: 0; } }
+@keyframes process-figure-process-shot---process-figure-process-shot-tx-3 { 0% { --process-figure-process-shot-tx: 1.00055; } 100% { --process-figure-process-shot-tx: 0; } }
+@keyframes process-figure-process-shot---process-figure-process-shot-tx-4 { 0% { --process-figure-process-shot-tx: 1.0002; } 100% { --process-figure-process-shot-tx: 0; } }
+@keyframes process-figure-process-shot---process-figure-process-shot-ty { 0% { --process-figure-process-shot-ty: 1; } 100% { --process-figure-process-shot-ty: 0; } }
+@keyframes process-p-m-text-3-opacity { 0% { opacity: 0.22; } 100% { opacity: 1; } }
+@keyframes process-p-m-text-3-visibility { 0% { visibility: visible; } 100% { visibility: visible; } }
+@media (min-width: 900px) {
+  #process .process__track { view-timeline: --process-t1 block; view-timeline-inset: 0; }
+  #process .process__days { animation-range: cover 100vh cover calc(91.954% - 83.908vh); }
+  #process .process__days > li:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4), :nth-of-type(5)) > .process__shot { animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1), linear; }
+  #process .process__days > li:nth-of-type(2) > .process__shot { animation-name: process-figure-process-shot-scale, process-figure-process-shot---process-figure-process-shot-tx; animation-range: cover calc(17.2414% + 65.5172vh) cover calc(22.9885% + 54.023vh), cover 100vh cover calc(22.9885% + 54.023vh); translate: calc(var(--process-figure-process-shot-tx) * (var(--process-m2-x) - var(--process-m1-x))) 0px; }
+  #process .process__days > li:nth-of-type(3) > .process__shot { animation-name: process-figure-process-shot-scale, process-figure-process-shot---process-figure-process-shot-tx-2; animation-range: cover calc(40.2299% + 19.5402vh) cover calc(45.977% + 8.046vh), cover 100vh cover calc(45.977% + 8.046vh); translate: calc(var(--process-figure-process-shot-tx) * (var(--process-m2-x) - var(--process-m3-x))) 0px; }
+  #process .process__days > li:nth-of-type(4) > .process__shot { animation-name: process-figure-process-shot-scale, process-figure-process-shot---process-figure-process-shot-tx-3; animation-range: cover calc(63.2184% - 26.4368vh) cover calc(68.9655% - 37.931vh), cover 100vh cover calc(68.9655% - 37.931vh); translate: calc(var(--process-figure-process-shot-tx) * (var(--process-m2-x) - var(--process-m4-x))) 0px; }
+  #process .process__days > li:nth-of-type(5) > .process__shot { animation-name: process-figure-process-shot-scale, process-figure-process-shot---process-figure-process-shot-tx-4; animation-range: cover calc(86.2069% - 72.4138vh) cover calc(91.954% - 83.908vh), cover 100vh cover calc(91.954% - 83.908vh); translate: calc(var(--process-figure-process-shot-tx) * (var(--process-m2-x) - var(--process-m5-x))) 0px; }
+  #process .process__days > li:nth-of-type(2) > .m-text-3, #process .process__days > li:nth-of-type(2) > .m-text-4, #process .process__days > li:nth-of-type(2) > .m-text { animation-range: cover calc(16.092% + 67.8161vh) cover calc(22.9885% + 54.023vh); }
+  #process .process__days > li:nth-of-type(3) > .m-text-3, #process .process__days > li:nth-of-type(3) > .m-text-4, #process .process__days > li:nth-of-type(3) > .m-text { animation-range: cover calc(39.0805% + 21.8391vh) cover calc(45.977% + 8.046vh); }
+  #process .process__days > li:nth-of-type(4) > .m-text-3, #process .process__days > li:nth-of-type(4) > .m-text-4, #process .process__days > li:nth-of-type(4) > .m-text { animation-range: cover calc(62.069% - 24.1379vh) cover calc(68.9655% - 37.931vh); }
+  #process .process__days > li:nth-of-type(5) > .m-text-3, #process .process__days > li:nth-of-type(5) > .m-text-4, #process .process__days > li:nth-of-type(5) > .m-text { animation-range: cover calc(85.0575% - 70.1149vh) cover calc(91.954% - 83.908vh); }
+}
+@media (max-width: 899.98px) {
+  #process .process__days { view-timeline: --process-t1 block; view-timeline-inset: 0; animation-range: cover 70vh cover calc(70vh + (var(--process-m5-y) - var(--process-m2-y)) * 4 / 4.35); }
+  #process .process__days > li:not(:first-child) > .process__shot { animation-name: process-figure-process-shot---process-figure-process-shot-ty, process-figure-process-shot-scale; animation-timing-function: linear, cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-range: cover 70vh cover calc(70vh + (var(--process-m5-y) - var(--process-m2-y)) * var(--i) / 4.35), cover calc(70vh + (var(--process-m5-y) - var(--process-m2-y)) * (var(--i) - 0.25) / 4.35) cover calc(70vh + (var(--process-m5-y) - var(--process-m2-y)) * var(--i) / 4.35); translate: 0px calc(var(--process-figure-process-shot-ty) * (var(--process-m2-y) + 23px - var(--process-shot-y))); }
+  #process .process__days > li:not(:first-child) > :is(.m-text-3, .m-text-4, .m-text) { animation-range: cover calc(70vh + (var(--process-m5-y) - var(--process-m2-y)) * (var(--i) - 0.3) / 4.35) cover calc(70vh + (var(--process-m5-y) - var(--process-m2-y)) * var(--i) / 4.35); }
+}
+}
+}
+</style>
+<style data-8b-part="scene:reviews-stair" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+@property --reviews-p { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --reviews-shift { syntax: '<number>'; inherits: true; initial-value: 1; }
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+  #reviews .reviews__track-wrap { height: 320vh; }
+  #reviews .reviews__stage { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 72px 0 32px; overflow: hidden; }
+  #reviews .reviews__track { width: max-content; overflow: visible; scroll-snap-type: none; padding-bottom: 0; }
+}
+@layer scenes {
+#reviews { --reviews-step: min(44px, 5.5vh); --reviews-ease-power1-inout: linear(0, 0.0002 1%, 0.0008 2%, 0.0018 3%, 0.0032 4%, 0.005 5%, 0.0072 6%, 0.0098 7%, 0.0128 8%, 0.0162 9%, 0.02 10%, 0.0242 11%, 0.0288 12%, 0.0338 13%, 0.0392 14%, 0.045 15%, 0.0512 16%, 0.0578 17%, 0.0648 18%, 0.0722 19%, 0.08 20%, 0.0882 21%, 0.0968 22%, 0.1058 23%, 0.1152 24%, 0.125 25%, 0.1352 26%, 0.1458 27%, 0.1568 28%, 0.1682 29%, 0.18 30%, 0.1922 31%, 0.2048 32%, 0.2178 33%, 0.2312 34%, 0.245 35%, 0.2592 36%, 0.2738 37%, 0.2888 38%, 0.3042 39%, 0.32 40%, 0.3362 41%, 0.3528 42%, 0.3698 43%, 0.3872 44%, 0.405 45%, 0.4232 46%, 0.4418 47%, 0.4608 48%, 0.4802 49%, 0.5 50%, 0.5198 51%, 0.5392 52%, 0.5582 53%, 0.5768 54%, 0.595 55%, 0.6128 56%, 0.6302 57%, 0.6472 58%, 0.6638 59%, 0.68 60%, 0.6958 61%, 0.7112 62%, 0.7262 63%, 0.7408 64%, 0.755 65%, 0.7688 66%, 0.7822 67%, 0.7952 68%, 0.8078 69%, 0.82 70%, 0.8318 71%, 0.8432 72%, 0.8542 73%, 0.8648 74%, 0.875 75%, 0.8848 76%, 0.8942 77%, 0.9032 78%, 0.9118 79%, 0.92 80%, 0.9278 81%, 0.9352 82%, 0.9422 83%, 0.9488 84%, 0.955 85%, 0.9608 86%, 0.9662 87%, 0.9712 88%, 0.9758 89%, 0.98 90%, 0.9838 91%, 0.9872 92%, 0.9902 93%, 0.9928 94%, 0.995 95%, 0.9968 96%, 0.9982 97%, 0.9992 98%, 0.9998 99%, 1); timeline-scope: --reviews-t1; animation-name: reviews-reviews---reviews-shift; animation-timeline: --reviews-t1; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; }
+#reviews .reviews__track-wrap { view-timeline: --reviews-t1 block; view-timeline-inset: 0; }
+#reviews .reviews__track { animation-name: reviews-track-p; animation-timeline: --reviews-t1; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; translate: calc(-1 * var(--reviews-p) * max(0px, (var(--reviews-m6-sw) - var(--reviews-m7-cw)))) 0px; }
+#reviews .reviews__track > li { animation-name: reviews-card-level; animation-timeline: --reviews-t1; animation-range: cover 100vh cover calc(100vh + min(1, max(0.001, var(--i) * ((var(--reviews-m6-w) - 2 * var(--space-1) + 20px) / var(--n)) / max(1px, (var(--reviews-m6-sw) - var(--reviews-m7-cw))))) * (100% - 200vh)); animation-timing-function: var(--reviews-ease-power1-inout); animation-fill-mode: both; transform: none; }
+@media (max-width: 899.98px) {
+  #reviews { --reviews-step: 30px; }
+}
+@keyframes reviews-reviews---reviews-shift { 0% { --reviews-shift: 0; } 100% { --reviews-shift: 1; } }
+@keyframes reviews-track-p { 0% { --reviews-p: 0; } 100% { --reviews-p: 1; } }
+@keyframes reviews-card-level { 0% { translate: 0px calc(var(--i) * var(--reviews-step)); } 100% { translate: 0px 0px; } }
+}
+}
+</style>
+<style data-8b-part="scene:aftercare-haze" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+#aftercare .care__photo { view-timeline: --aftercare-t1 block; view-timeline-inset: 0; }
+#aftercare .care__statement { view-timeline: --aftercare-t2 block; view-timeline-inset: 0; }
+#aftercare .care__statement .w { animation-name: aftercare-word-clear; animation-timeline: --aftercare-t2; animation-range: cover calc(18vh + (100% - 66vh) * 0.7 * var(--i) / var(--n) / (1 - 0.7 / var(--n))) cover calc(18vh + (100% - 66vh) * (0.7 * var(--i) / var(--n) + 0.3) / (1 - 0.7 / var(--n))); animation-timing-function: linear; animation-fill-mode: both; }
+@media (min-width: 1024px) and (hover: hover) {
+  #aftercare .care__statement .w { animation-name: aftercare-word-clear, aftercare-word-focus; }
+}
+@keyframes aftercare-word-clear { from { opacity: 0.14; } to { opacity: 1; } }
+@keyframes aftercare-word-focus { from { filter: blur(6px); } to { filter: blur(0px); } }
+#aftercare .care__photo > img { animation-name: aftercare-figure-care-photo-img-translate, aftercare-figure-care-photo-img-scale; animation-timeline: --aftercare-t1; animation-range: cover 0% cover 50%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes aftercare-figure-care-photo-img-translate { 0% { translate: 0px -9%; } 100% { translate: 0px 0px; } }
+@keyframes aftercare-figure-care-photo-img-scale { 0% { scale: 1.18; } 100% { scale: 1; } }
+}
+}
+</style>
+<style data-8b-part="scene:footer-mark" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+#footer { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
+#footer .footer__mark { animation-name: footer-mark-scale; animation-timeline: --footer-t1; animation-range: cover 0% cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; transform-origin: 0 50%; }
+@keyframes footer-mark-scale { 0% { scale: 0.5753 1; } 5% { scale: 0.6249 1; } 10% { scale: 0.6717 1; } 15% { scale: 0.716 1; } 20% { scale: 0.753 1; } 25% { scale: 0.7846 1; } 30% { scale: 0.8125 1; } 35% { scale: 0.8382 1; } 40% { scale: 0.8622 1; } 45% { scale: 0.8843 1; } 50% { scale: 0.9044 1; } 55% { scale: 0.9226 1; } 60% { scale: 0.9388 1; } 65% { scale: 0.9531 1; } 70% { scale: 0.9655 1; } 75% { scale: 0.9761 1; } 80% { scale: 0.9847 1; } 85% { scale: 0.9914 1; } 90% { scale: 0.9962 1; } 95% { scale: 0.999 1; } 100% { scale: 1 1; } }
+}
+}
+</style>
+<style data-8b-part="scene:opening-assembly" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+@property --opening-haze { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --opening-line { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --opening-sweep { syntax: '<number>'; inherits: true; initial-value: 0; }
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer sections {
+  #opening .opening__mark-box { animation: opening-rise 1.05s cubic-bezier(.2, .75, .15, 1) backwards; }
+  #opening .opening__title { animation: opening-up .9s .12s cubic-bezier(.2, .75, .15, 1) backwards; }
+  #opening .opening__side { animation: opening-up .9s .26s cubic-bezier(.2, .75, .15, 1) backwards; }
+  #opening .opening__shine { animation: opening-shine 6.4s cubic-bezier(.5, 0, .3, 1) .9s infinite; }
+  #opening .opening__shine-text { animation: opening-shine-text 6.4s cubic-bezier(.5, 0, .3, 1) .9s infinite; }
+}
+@layer scenes {
+#opening { --opening-ease-power1-inout: linear(0, 0.0002 1%, 0.0008 2%, 0.0018 3%, 0.0032 4%, 0.005 5%, 0.0072 6%, 0.0098 7%, 0.0128 8%, 0.0162 9%, 0.02 10%, 0.0242 11%, 0.0288 12%, 0.0338 13%, 0.0392 14%, 0.045 15%, 0.0512 16%, 0.0578 17%, 0.0648 18%, 0.0722 19%, 0.08 20%, 0.0882 21%, 0.0968 22%, 0.1058 23%, 0.1152 24%, 0.125 25%, 0.1352 26%, 0.1458 27%, 0.1568 28%, 0.1682 29%, 0.18 30%, 0.1922 31%, 0.2048 32%, 0.2178 33%, 0.2312 34%, 0.245 35%, 0.2592 36%, 0.2738 37%, 0.2888 38%, 0.3042 39%, 0.32 40%, 0.3362 41%, 0.3528 42%, 0.3698 43%, 0.3872 44%, 0.405 45%, 0.4232 46%, 0.4418 47%, 0.4608 48%, 0.4802 49%, 0.5 50%, 0.5198 51%, 0.5392 52%, 0.5582 53%, 0.5768 54%, 0.595 55%, 0.6128 56%, 0.6302 57%, 0.6472 58%, 0.6638 59%, 0.68 60%, 0.6958 61%, 0.7112 62%, 0.7262 63%, 0.7408 64%, 0.755 65%, 0.7688 66%, 0.7822 67%, 0.7952 68%, 0.8078 69%, 0.82 70%, 0.8318 71%, 0.8432 72%, 0.8542 73%, 0.8648 74%, 0.875 75%, 0.8848 76%, 0.8942 77%, 0.9032 78%, 0.9118 79%, 0.92 80%, 0.9278 81%, 0.9352 82%, 0.9422 83%, 0.9488 84%, 0.955 85%, 0.9608 86%, 0.9662 87%, 0.9712 88%, 0.9758 89%, 0.98 90%, 0.9838 91%, 0.9872 92%, 0.9902 93%, 0.9928 94%, 0.995 95%, 0.9968 96%, 0.9982 97%, 0.9992 98%, 0.9998 99%, 1); view-timeline: --opening-t block; view-timeline-inset: 0; }
+#opening .opening__mark { animation-name: opening-mark-out; animation-timeline: --opening-t; animation-range: cover 100vh cover calc(100vh + 0.3 * (100% - 200vh)); animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); animation-fill-mode: both; }
+#opening .opening__intro { animation-name: opening-intro-up; animation-timeline: --opening-t; animation-range: cover 100vh cover calc(100vh + 0.42 * (100% - 200vh)); animation-timing-function: linear; animation-fill-mode: both; }
+#opening .opening__tiles { --opening-cols: 6; --opening-rows: 4; position: absolute; inset: 0; display: grid; grid-template-columns: repeat(var(--opening-cols), 1fr); grid-template-rows: repeat(var(--opening-rows), 1fr); pointer-events: none; animation-name: opening-tiles-off; animation-timeline: --opening-t; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; }
+#opening .opening__tile { --opening-c: mod(var(--i), var(--opening-cols)); --opening-r: round(down, var(--i) / var(--opening-cols)); position: relative; overflow: hidden; will-change: transform; animation-name: opening-tile-in, opening-tile-show; animation-timeline: --opening-t; animation-range: cover calc(100vh + (0.03 + var(--opening-delay)) * (100% - 200vh)) cover calc(100vh + (0.39 + var(--opening-delay)) * (100% - 200vh)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1), cubic-bezier(0.3333, 0, 0.6667, 0.3333); animation-fill-mode: both; }
+#opening .opening__tile > img { position: absolute; max-width: none; width: calc(var(--opening-cols) * 100%); height: calc(var(--opening-rows) * 100%); left: calc(var(--opening-c) * -100%); top: calc(var(--opening-r) * -100%); object-fit: cover; }
+#opening .opening__img { animation-name: opening-img-on; animation-timeline: --opening-t; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; }
+#opening .opening__frame { animation-name: opening-haze, opening-line, opening-sweep; animation-timeline: --opening-t; animation-range: cover 100vh cover calc(100% - 100vh), cover 100vh cover calc(100% - 100vh), cover calc(100vh + 0.57 * (100% - 200vh)) cover calc(100vh + 0.91 * (100% - 200vh)); animation-timing-function: linear, linear, var(--opening-ease-power1-inout); animation-fill-mode: both; }
+#opening .opening__frame::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, color-mix(in srgb, var(--color-2) 30%, transparent), color-mix(in srgb, var(--color-3) 24%, transparent)); opacity: var(--opening-haze, 0); clip-path: inset(0 0 0 calc(var(--opening-sweep, 0) * 1%)); pointer-events: none; }
+#opening .opening__frame::before { content: ""; position: absolute; top: -14px; bottom: -14px; left: -1px; z-index: 3; width: 2px; background: var(--color-2); opacity: var(--opening-line, 0); transform: translateX(calc(var(--opening-sweep, 0) * 1cqw)); pointer-events: none; }
+#opening .opening__claim { --opening-k: 0; }
+#opening .opening__facts > li { --opening-k: calc(var(--i) + 1); }
+#opening .opening__claim, #opening .opening__facts > li { animation-name: opening-statement-in; animation-timeline: --opening-t; animation-range: cover calc(100vh + (0.62 + 0.05 * var(--opening-k)) * (100% - 200vh)) cover calc(100vh + (0.82 + 0.05 * var(--opening-k)) * (100% - 200vh)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+@media (max-width: 899.98px) {
+  #opening .opening__tiles { --opening-cols: 3; }
+  #opening .opening__tile:nth-child(n + 13) { display: none; }
+  #opening .opening__tile { animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1), cubic-bezier(0.3333, 0, 0.6667, 0); }
+}
+@media (min-width: 1024px) and (hover: hover) {
+  #opening .opening__tile { animation-name: opening-tile-in, opening-tile-show, opening-tile-blur; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1), cubic-bezier(0.3333, 0, 0.6667, 0.3333), cubic-bezier(0.3333, 1, 0.6667, 1); }
+}
+@keyframes opening-mark-out { from { translate: 0 0; scale: 1; opacity: 1; visibility: visible; } to { translate: 0 -38%; scale: 0.86; opacity: 0; visibility: hidden; } }
+@keyframes opening-intro-up { from { translate: 0 0; } to { translate: 0 -14vh; } }
+@keyframes opening-tiles-off { 0%, 54% { opacity: 1; visibility: visible; } 54.001%, 100% { opacity: 0; visibility: hidden; } }
+@keyframes opening-img-on { 0%, 54% { opacity: 0; visibility: hidden; } 54.001%, 100% { opacity: 1; visibility: visible; } }
+@keyframes opening-tile-in { from { translate: calc((var(--opening-c) + 0.5 - var(--opening-cols) / 2) * (var(--opening-spread) - 1) * 100% + var(--opening-drift) * 6vw) calc(var(--opening-lift) * -100vh + (var(--opening-r) + 0.5 - var(--opening-rows) / 2) * (var(--opening-spread) - 1) * 100%); rotate: calc(var(--opening-turn) * 1deg); scale: var(--opening-scale); } to { translate: 0 0; rotate: 0deg; scale: 1; } }
+@keyframes opening-tile-show { from { opacity: 0; visibility: hidden; } to { opacity: 1; visibility: visible; } }
+@keyframes opening-tile-blur { from { filter: blur(10px); } to { filter: blur(0px); } }
+@keyframes opening-haze { 0%, 40% { --opening-haze: 0; } 52%, 100% { --opening-haze: 1; } }
+@keyframes opening-line { 0%, 56% { --opening-line: 0; } 59%, 91% { --opening-line: 1; } 95%, 100% { --opening-line: 0; } }
+@keyframes opening-sweep { from { --opening-sweep: 0; } to { --opening-sweep: 100; } }
+@keyframes opening-statement-in { from { opacity: 0.2; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+}
+}
+</style>
+</head>
+<body>
+<!-- navigation: fixed bar: wordmark, five section links in the page's own link style, Menu button on phones with a full-screen overlay -->
+<header id="nav" class="nav" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="136px">
+  <a class="m-text-5 nav__logo" href="#opening" aria-label="Vernis, back to the top">Vernis</a>
+  <nav aria-label="Main">
+    <ul class="nav__list">
+      <li><a class="m-link" href="#treatments"><span class="m-link__label">Treatments</span></a></li>
+      <li><a class="m-link" href="#work"><span class="m-link__label">Work</span></a></li>
+      <li><a class="m-link" href="#process"><span class="m-link__label">Process</span></a></li>
+      <li><a class="m-link" href="#studio"><span class="m-link__label">Studio</span></a></li>
+      <li><a class="m-link" href="#contact"><span class="m-link__label">Book</span></a></li>
+    </ul>
+  </nav>
+  <button class="m-link nav__toggle" type="button" popovertarget="menu"><span class="m-link__label">Menu</span></button>
+  <div class="nav__overlay" id="menu" popover>
+    <div class="nav__overlay-top">
+      <span class="m-text-5 nav__logo" aria-hidden="true">Vernis</span>
+      <button class="m-link nav__close" type="button" popovertarget="menu" popovertargetaction="hide" autofocus><span class="m-link__label">Close</span></button>
+    </div>
+    <ul class="nav__overlay-list">
+      <li><a class="m-text-2" href="#treatments">Treatments</a></li>
+      <li><a class="m-text-2" href="#work">Work</a></li>
+      <li><a class="m-text-2" href="#process">Process</a></li>
+      <li><a class="m-text-2" href="#studio">Studio</a></li>
+      <li><a class="m-text-2" href="#contact">Book</a></li>
+    </ul>
+    <p class="m-text nav__overlay-foot">Unit 4, Example Works, Ancoats, Manchester M4 0ZZ · <a data-8b-placeholder="phone" href="tel:+441610000000">0161 000 0000</a></p>
+  </div>
+<span class="mark nav-mark-1" data-8b-motion="mark" data-8b-enter="0% toggle" style="top: 24px" aria-hidden="true" hidden></span></header>
+
+<main id="main">
+<!-- opening: two screens: a wide wordmark with headline, intro, two actions and an address caption, then a framed photo of a car in a tunnel of light with a claim and three tags (animation: scene:opening-assembly) -->
+<section id="opening" class="opening" data-8b-section="opening">
+  <div class="opening__one">
+    <div class="opening__mark-box">
+      <p class="m-text-5 opening__mark" style="--len:6"><span class="opening__word">Vernis</span><span class="opening__shine" aria-hidden="true"><span class="opening__shine-text">Vernis</span></span></p>
+    </div>
+    <div class="opening__intro">
+      <h1 class="m-text-2 opening__title">You see the finish before you see the car.</h1>
+      <div class="opening__side">
+        <p class="m-text opening__lede">Vernis is a detail studio in Ancoats, Manchester. We correct paint, seal it with ceramic and bring interiors back — one car at a time, for owners who notice how a panel catches the light.</p>
+        <div class="opening__actions">
+          <a class="m-btn" href="#contact"><span class="m-btn__label">Book an inspection</span></a>
+          <a class="m-link" href="#work"><span class="m-link__label">See the work</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="opening__foot">
+      <p class="m-cap"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Correction · Coating · Interiors</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <p class="m-text-3">Example Works, Manchester M4</p>
+    </div>
+  </div>
+  <div class="opening__two">
+    <div class="opening__stage">
+      <figure class="opening__frame">
+        <img loading="lazy" class="opening__img" src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="A dark car standing in a tunnel of white light panels, every panel line reflected in its paint" width="1600" height="900">
+        <div class="opening__tiles" aria-hidden="true" data-8b-items data-8b-fixed="24">
+          <div class="opening__tile" style="--opening-spread: 1.60396; --opening-lift: 0.86824; --opening-drift: -0.39748; --opening-scale: 0.63315; --opening-turn: -3.10209; --opening-delay: 0.04388"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.30074; --opening-lift: 0.51472; --opening-drift: 0.97804; --opening-scale: 0.36059; --opening-turn: 2.32384; --opening-delay: 0.10579"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 2.05724; --opening-lift: 0.54506; --opening-drift: 0.07468; --opening-scale: 0.4654; --opening-turn: 4.97035; --opening-delay: 0.10546"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.5343; --opening-lift: 1.0329; --opening-drift: -0.33705; --opening-scale: 0.52111; --opening-turn: 1.05386; --opening-delay: 0.03121"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.54592; --opening-lift: 1.04491; --opening-drift: 0.59564; --opening-scale: 0.40633; --opening-turn: 4.26355; --opening-delay: 0.05633"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.65833; --opening-lift: 0.61154; --opening-drift: 0.62207; --opening-scale: 0.4399; --opening-turn: -7.31376; --opening-delay: 0.00937"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.46921; --opening-lift: 1.03587; --opening-drift: 0.27537; --opening-scale: 0.3423; --opening-turn: -13.69002; --opening-delay: 0.10612"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.39874; --opening-lift: 0.69536; --opening-drift: 0.00407; --opening-scale: 0.47644; --opening-turn: 3.48499; --opening-delay: 0.13883"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.93389; --opening-lift: 0.50897; --opening-drift: 0.40645; --opening-scale: 0.47008; --opening-turn: 4.3633; --opening-delay: 0.13337"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 2.0839; --opening-lift: 0.57319; --opening-drift: -0.15134; --opening-scale: 0.42964; --opening-turn: 4.05896; --opening-delay: 0.06809"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.96676; --opening-lift: 0.59673; --opening-drift: 0.28947; --opening-scale: 0.41785; --opening-turn: 1.2367; --opening-delay: 0.1133"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.97992; --opening-lift: 0.84927; --opening-drift: 0.26122; --opening-scale: 0.63789; --opening-turn: 4.78964; --opening-delay: 0.03848"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 2.02176; --opening-lift: 0.64022; --opening-drift: 0.6047; --opening-scale: 0.31322; --opening-turn: 4.72756; --opening-delay: 0.03291"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.80774; --opening-lift: 0.91433; --opening-drift: 0.00892; --opening-scale: 0.35362; --opening-turn: -11.68908; --opening-delay: 0.01328"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.70271; --opening-lift: 0.83162; --opening-drift: -0.07485; --opening-scale: 0.64289; --opening-turn: 15.41425; --opening-delay: 0.01469"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 2.04091; --opening-lift: 0.97509; --opening-drift: -0.90141; --opening-scale: 0.39591; --opening-turn: -14.41289; --opening-delay: 0.11461"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.51005; --opening-lift: 0.81965; --opening-drift: -0.14266; --opening-scale: 0.32436; --opening-turn: 2.30038; --opening-delay: 0.03295"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.52158; --opening-lift: 0.73101; --opening-drift: 0.82227; --opening-scale: 0.51622; --opening-turn: 13.36497; --opening-delay: 0.09095"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.73575; --opening-lift: 0.97825; --opening-drift: -0.4095; --opening-scale: 0.60426; --opening-turn: -11.30672; --opening-delay: 0.15279"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.72746; --opening-lift: 0.85705; --opening-drift: -0.55045; --opening-scale: 0.44205; --opening-turn: -0.2446; --opening-delay: 0.07915"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.94445; --opening-lift: 0.78474; --opening-drift: 0.99214; --opening-scale: 0.41395; --opening-turn: 15.52163; --opening-delay: 0.07354"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.96211; --opening-lift: 0.58549; --opening-drift: -0.01581; --opening-scale: 0.4317; --opening-turn: -4.19529; --opening-delay: 0.07213"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.54235; --opening-lift: 0.86359; --opening-drift: 0.5205; --opening-scale: 0.45526; --opening-turn: 4.96622; --opening-delay: 0.07089"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+          <div class="opening__tile" style="--opening-spread: 1.84742; --opening-lift: 0.77408; --opening-drift: 0.03073; --opening-scale: 0.47514; --opening-turn: 6.96092; --opening-delay: 0.08553"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
+        </div>
+      </figure>
+      <div class="opening__statement">
+        <p class="m-text-4 opening__claim">Corrected panel by panel, sealed once, and handed back in a finish that reads like still water.</p>
+        <ul class="opening__facts" data-8b-items>
+          <li class="m-tag">Paint read on every panel</li>
+          <li class="m-tag">Five days in the studio</li>
+          <li class="m-tag">Five-year coating</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- treatments: three tall rows: treatment name in the wide face, lead, text, time in the studio, price from, and a photo (animation: scene:treatments-focus) -->
+<section id="treatments" class="treat" data-8b-section="treatments">
+  <div class="treat__head">
+    <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Treatments</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+    <h2 class="m-text-2 treat__title">Three treatments, one standard of light.</h2>
+    <p class="m-text treat__intro">Every car starts with an inspection under daylight lamps. From there we agree one treatment or a combination, and a price that does not move once the car is in.</p>
+  </div>
+  <ol class="treat__list" data-8b-items data-8b-fixed="3">
+    <li class="treat__row">
+      <div class="treat__name-box"><h3 class="m-text-6 treat__name" style="--len:16">Paint correction</h3></div>
+      <div class="treat__body">
+        <p class="m-text-4 treat__lead">Swirls, holograms and wash marring polished out in two or three stages.</p>
+        <p class="m-text treat__text">We work panel by panel under inspection lamps, compounding only as deep as the readings allow, then refining until no haze is left in the reflection.</p>
+        <dl class="treat__spec">
+          <div><dt class="m-text-3">In the studio</dt><dd class="m-text">2–3 days</dd></div>
+          <div><dt class="m-text-3">From</dt><dd class="m-text">£680</dd></div>
+        </dl>
+      </div>
+      <figure class="treat__photo"><img src="https://images.unsplash.com/photo-1780558852671-e47265577239?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8Y2FyJTIwcG9saXNoaW5nJTIwbWFjaGluZSUyMGRldGFpbGluZ3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=740&amp;q=60" alt="A rotary polisher working across the dark bonnet of a car" width="1600" height="900" loading="lazy"></figure>
+    </li>
+    <li class="treat__row">
+      <div class="treat__name-box"><h3 class="m-text-6 treat__name" style="--len:15">Ceramic coating</h3></div>
+      <div class="treat__body">
+        <p class="m-text-4 treat__lead">Two layers of glass-hard coating that make the gloss last and the washing easy.</p>
+        <p class="m-text treat__text">Applied after correction, levelled by hand and cured under infrared. Water beads and rolls off; road film lets go with a rinse. Five-year warranty with a yearly check.</p>
+        <dl class="treat__spec">
+          <div><dt class="m-text-3">In the studio</dt><dd class="m-text">1–2 days</dd></div>
+          <div><dt class="m-text-3">From</dt><dd class="m-text">£890</dd></div>
+        </dl>
+      </div>
+      <figure class="treat__photo"><img src="https://images.unsplash.com/photo-1734557280462-26eb09e1f6ea?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTB8fHdhdGVyJTIwYmVhZGluZyUyMGNhciUyMHBhaW50fGVufDF8MHx8fDE3OTEzODEwMTl8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=630&amp;q=60" alt="Round water beads standing on a coated grey panel" width="1600" height="1067" loading="lazy"></figure>
+    </li>
+    <li class="treat__row">
+      <div class="treat__name-box"><h3 class="m-text-6 treat__name" style="--len:13">Interior care</h3></div>
+      <div class="treat__body">
+        <p class="m-text-4 treat__lead">Leather cleaned and fed, fabrics extracted, every vent and seam brushed out.</p>
+        <p class="m-text treat__text">Matte stays matte: no silicone shine on the dash, no perfume in the cabin. Only the smell of clean leather and a car that feels newer than its mileage.</p>
+        <dl class="treat__spec">
+          <div><dt class="m-text-3">In the studio</dt><dd class="m-text">1 day</dd></div>
+          <div><dt class="m-text-3">From</dt><dd class="m-text">£240</dd></div>
+        </dl>
+      </div>
+      <figure class="treat__photo"><img src="https://images.unsplash.com/photo-1691157415383-9e85455a0f9e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8Y2FyJTIwbGVhdGhlciUyMGludGVyaW9yJTIwc2VhdHMlMjBkZXRhaWx8ZW58MXwwfHx8MTc5MTM4MTAyMHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=630&amp;q=60" alt="Cognac leather seats in a classic car, cleaned and fed" width="1600" height="1067" loading="lazy"></figure>
+    </li>
+  </ol>
+</section>
+
+<!-- measure: a sheet of twelve panels with paint depth in microns and a bar for each; one flagged as resprayed (animation: scene:measure-scan) -->
+<section id="measure" class="measure" data-8b-section="measure">
+  <div class="measure__grid">
+    <div class="measure__head">
+      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Paint readings</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <h2 class="m-text-2">We read the paint before we cut it.</h2>
+      <p class="m-text">Clear coat is thinner than a sheet of paper. Before a polisher touches the car we take a gauge reading on every panel, so correction stops where the clear coat says stop. The readings go home with you — these are from an estate that came in last month.</p>
+    </div>
+    <div class="measure__sheet">
+      <p class="m-text-3 measure__legend"><span>Panel</span><span>Paint depth</span><span>Microns</span></p>
+      <ol class="measure__rows" data-8b-items data-8b-fixed="12" data-8b-box="measure-rows@section">
+        <li class="measure__row" style="--measure-v:118"><span class="m-text">Bonnet</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="118">118 µm</data></li>
+        <li class="measure__row" style="--measure-v:124"><span class="m-text">Roof</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="124">124 µm</data></li>
+        <li class="measure__row" style="--measure-v:112"><span class="m-text">Tailgate</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="112">112 µm</data></li>
+        <li class="measure__row" style="--measure-v:121"><span class="m-text">Front left wing</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="121">121 µm</data></li>
+        <li class="measure__row" style="--measure-v:117"><span class="m-text">Front right wing</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="117">117 µm</data></li>
+        <li class="measure__row" style="--measure-v:126"><span class="m-text">Front left door</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="126">126 µm</data></li>
+        <li class="measure__row" style="--measure-v:119"><span class="m-text">Front right door</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="119">119 µm</data></li>
+        <li class="measure__row measure__row--flag" style="--measure-v:214"><span class="m-text">Rear left door</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="214">214 µm</data><span class="m-text-3 measure__flag">Resprayed panel — refined by hand only</span></li>
+        <li class="measure__row" style="--measure-v:122"><span class="m-text">Rear right door</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="122">122 µm</data></li>
+        <li class="measure__row" style="--measure-v:109"><span class="m-text">Rear left quarter</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="109">109 µm</data></li>
+        <li class="measure__row" style="--measure-v:113"><span class="m-text">Rear right quarter</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="113">113 µm</data></li>
+        <li class="measure__row" style="--measure-v:98"><span class="m-text">Rear bumper</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="98">98 µm</data></li>
+      </ol>
+      <p class="m-text measure__foot">Factory paint on this car: 95–130 µm. Bars to 240 µm.</p>
+      <span class="measure__scan" aria-hidden="true" data-8b-box="measure-scanline"></span>
+    </div>
+  </div>
+</section>
+
+<!-- work: an offset grid of five recent cars, each with two tags on the photo, a name and a description (animation: scene:work-drift) -->
+<section id="work" class="work" data-8b-section="work">
+  <div class="work__head">
+    <div class="work__head-text">
+      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Recent cars</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <h2 class="m-text-2 work__title">Cars that left the studio this season.</h2>
+    </div>
+    <a class="m-link" href="#contact"><span class="m-link__label">Book a slot</span></a>
+  </div>
+  <div class="work__grid" data-8b-items data-8b-fixed="5">
+    <article class="work__item" style="--work-article-work-item-translate-from-2: -67.5px; --work-article-work-item-translate-from-2-m: -22.5px">
+      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1784379926533-c84b04e6e808?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8Z3JlZW4lMjBjbGFzc2ljJTIwY2FyfGVufDF8MHx8fDE3OTEzODEwNDR8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=680&amp;q=60" alt="A light green 1970s 911 parked on cobblestones" width="1600" height="1200" loading="lazy"><ul class="work__tags"><li class="m-tag">Two-stage correction</li><li class="m-tag">Ceramic</li></ul></figure>
+      <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>1973 911 T, light green</h3>
+      <p class="m-text work__desc">Original paint, soft and thin in places. Eighteen microns taken off at most; every panel stayed above ninety-five.</p>
+    </article>
+    <article class="work__item" style="--work-article-work-item-translate-from-2: 150px; --work-article-work-item-translate-from-2-m: 50px">
+      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1645400379459-f6fd3d963fd4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=840&amp;q=60" alt="A black sports car lit from above in a dark room" width="1600" height="914" loading="lazy"><ul class="work__tags"><li class="m-tag">New-car prep</li><li class="m-tag">Ceramic</li></ul></figure>
+      <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>2023 coupé, black on black</h3>
+      <p class="m-text work__desc">Dealer swirls on a car with three hundred miles. One-step polish, two coats, and a cover for the drive home.</p>
+    </article>
+    <article class="work__item" style="--work-article-work-item-translate-from-2: 75px; --work-article-work-item-translate-from-2-m: 25px">
+      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1786561047822-f4010b9b5a25?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8Y2xhc3NpYyUyMHNwb3J0cyUyMGNhciUyMGdhcmFnZXxlbnwxfDB8fHwxNzkxMzgxMDM5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=870&amp;q=60" alt="A blue 1960s convertible with a black soft top in a white garage" width="1600" height="1228" loading="lazy"><ul class="work__tags"><li class="m-tag">Single-stage polish</li><li class="m-tag">Interior</li></ul></figure>
+      <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>1966 convertible, Nassau blue</h3>
+      <p class="m-text work__desc">Lacquer that had not seen a polisher in decades, on a bonnet that had seen too much sun. Finished by hand, the hood cleaned and proofed.</p>
+    </article>
+    <article class="work__item" style="--work-article-work-item-translate-from-2: -67.5px; --work-article-work-item-translate-from-2-m: -22.5px">
+      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1783108884066-fa83b4b4612f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8Y2xhc3NpYyUyMHNwb3J0cyUyMGNhciUyMGdhcmFnZXxlbnwxfDB8fHwxNzkxMzgxMDM5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=720&amp;q=60" alt="A black vintage roadster parked in an underground garage" width="1600" height="1067" loading="lazy"><ul class="work__tags"><li class="m-tag">Hand refinement</li><li class="m-tag">Leather</li></ul></figure>
+      <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>1952 roadster, black</h3>
+      <p class="m-text work__desc">No machine near seventy-year-old paint. Refined by hand over three days; the leather cleaned and fed twice.</p>
+    </article>
+    <article class="work__item" style="--work-article-work-item-translate-from-2: 150px; --work-article-work-item-translate-from-2-m: 50px">
+      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1667878604760-ea68d0fd321f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Y2xhc3NpYyUyMHNwb3J0cyUyMGNhciUyMGdhcmFnZXxlbnwxfDB8fHwxNzkxMzgxMDM5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=650&amp;q=60" alt="An olive 911 alone in a wide concrete garage, seen from above" width="1600" height="1067" loading="lazy"><ul class="work__tags"><li class="m-tag">Wet sanding</li><li class="m-tag">Three-stage</li></ul></figure>
+      <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>1979 911 SC, olive</h3>
+      <p class="m-text work__desc">A respray full of orange peel from a previous owner. Flatted, corrected and coated — the reflection now runs straight.</p>
+    </article>
+  </div>
+</section>
+<!-- studio: a photo of a car in a white room beside a short text and three facts with square markers -->
+<section id="studio" class="studio" data-8b-section="studio">
+  <div class="studio__grid">
+    <figure class="studio__photo" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1692260122105-28c26fc3c882?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8c2luZ2xlJTIwY2FyJTIwc3R1ZGlvJTIwbGlnaHRpbmd8ZW58MXwwfHx8MTc5MTM4MTA3NHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=750&amp;q=60" alt="An orange coupé standing alone in a white room lit by ceiling panels" width="1600" height="900" loading="lazy"></figure>
+    <div class="studio__text">
+      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">The studio</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <h2 class="m-text-2">One car in the studio at a time.</h2>
+      <p class="m-text studio__body">The bay at Example Works holds one car. Nothing else is sanded, polished or sprayed in the room while yours is there; the air is filtered, the floor is heated, and the lamps are the colour of a clear afternoon.</p>
+      <ul class="studio__facts" data-8b-items>
+        <li><span class="studio__marker" aria-hidden="true"></span><span class="m-text">Daylight lamps on three sides of the car</span></li>
+        <li><span class="studio__marker" aria-hidden="true"></span><span class="m-text">Coatings cure at a steady 20 °C</span></li>
+        <li><span class="studio__marker" aria-hidden="true"></span><span class="m-text">Collection and return within 30 miles</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- process: a working week of five day columns, Monday to Friday, with a stack of photos travelling across them (animation: scene:process-week) -->
+<section id="process" class="process" data-8b-section="process">
+  <div class="process__head">
+    <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Five days</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+    <h2 class="m-text-2 process__title">A working week for one car.</h2>
+    <p class="m-text process__intro">A full treatment runs Monday to Friday. At the end of each day you get a photo and the readings, so you know where the car is without having to ask.</p>
+  </div>
+  <div class="process__track">
+    <div class="process__stage">
+      <ol class="process__days" data-8b-items data-8b-fixed="5" data-8b-box="process-m2@section">
+        <li class="process__day">
+          <figure class="process__shot"><img src="https://images.unsplash.com/photo-1622329821376-a19fd6002562?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8ZGV0YWlsZXIlMjBpbnNwZWN0aW5nJTIwY2FyJTIwcGFpbnQlMjBsaWdodHxlbnwxfDB8fHwxNzkxMzgxMDQyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=430&amp;q=60" alt="A detailer leaning over a black car with an inspection lamp" width="1600" height="1200" loading="lazy"></figure>
+          <p class="m-text-3 process__dow">Monday</p>
+          <h3 class="m-text-4">Inspect and measure</h3>
+          <p class="m-text process__text">Lamps, gauge and notes. Every chip, scratch and respray is photographed and agreed with you before we start.</p>
+        </li>
+        <li class="process__day">
+          <figure class="process__shot" data-8b-box="process-m1@section process-shot"><img src="https://images.unsplash.com/photo-1605164598708-25701594473e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8Y2FyJTIwc25vdyUyMGZvYW0lMjB3YXNofGVufDF8MHx8fDE3OTEzODEwNDF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="A car covered in thick white snow foam inside a wash bay" width="1600" height="1067" loading="lazy"></figure>
+          <p class="m-text-3 process__dow">Tuesday</p>
+          <h3 class="m-text-4">Wash and decontaminate</h3>
+          <p class="m-text process__text">Snow foam, a two-bucket wash, iron fallout and tar dissolved, then clay on every panel until the paint feels like glass.</p>
+        </li>
+        <li class="process__day">
+          <figure class="process__shot" data-8b-box="process-m3@section process-shot"><img src="https://images.unsplash.com/photo-1658244546876-d82cbf1a1c9e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Y2FyJTIwcG9saXNoaW5nJTIwbWFjaGluZSUyMGRldGFpbGluZ3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="A polisher pressed to the dark bonnet of a car beside its headlight" width="1600" height="1067" loading="lazy"></figure>
+          <p class="m-text-3 process__dow">Wednesday</p>
+          <h3 class="m-text-4">Correct</h3>
+          <p class="m-text process__text">Compound and polish, panel by panel, re-reading the gauge as we go. The day ends with a look under every lamp.</p>
+        </li>
+        <li class="process__day">
+          <figure class="process__shot" data-8b-box="process-m4@section process-shot"><img src="https://images.unsplash.com/photo-1657658482808-38205fc2e506?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGV0YWlsZXIlMjBpbnNwZWN0aW5nJTIwY2FyJTIwcGFpbnQlMjBsaWdodHxlbnwxfDB8fHwxNzkxMzgxMDQyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="A gloved hand levelling coating on the front of a white car" width="1600" height="1067" loading="lazy"></figure>
+          <p class="m-text-3 process__dow">Thursday</p>
+          <h3 class="m-text-4">Coat</h3>
+          <p class="m-text process__text">A panel wipe, then two layers of ceramic, levelled by hand and cured under infrared overnight.</p>
+        </li>
+        <li class="process__day">
+          <figure class="process__shot" data-8b-box="process-m5@section process-shot"><img src="https://images.unsplash.com/photo-1667159590280-095fe9314f4e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8dmludGFnZSUyMGNhciUyMHN0dWRpb3xlbnwxfDB8fHwxNzkxMzgxMDQwfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=580&amp;q=60" alt="A finished black muscle car gleaming against a dark studio backdrop" width="1600" height="900" loading="lazy"></figure>
+          <p class="m-text-3 process__dow">Friday</p>
+          <h3 class="m-text-4">Finish and hand over</h3>
+          <p class="m-text process__text">Glass, wheels and cabin, a last look under the lamps, and the keys handed back with the readings and an aftercare kit.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- reviews: six owner quotes on cards that stand as a descending staircase and level into one row on a sideways track (animation: scene:reviews-stair) -->
+<section id="reviews" class="reviews" data-8b-section="reviews">
+  <div class="reviews__track-wrap">
+    <div class="reviews__stage" data-8b-box="reviews-m7@section">
+      <div class="reviews__head">
+        <div class="reviews__head-text">
+          <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Owners</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+          <h2 class="m-text-2">Owners, in their words.</h2>
+        </div>
+        <a class="m-link" href="#contact"><span class="m-link__label">Book an inspection</span></a>
+      </div>
+      <ul class="reviews__track" data-8b-items data-8b-box="reviews-m6@section" data-8b-fixed="6">
+        <li class="reviews__card">
+          <blockquote><p class="m-text-4 reviews__quote">“I had been told the paint on my 911 was too thin to touch. They measured it, showed me the numbers and found a way. It looks like 1989 again.”</p></blockquote>
+          <p class="reviews__who"><span class="m-text">Daniel Okafor</span><span class="m-text-3">1989 911 Carrera</span></p>
+        </li>
+        <li class="reviews__card">
+          <blockquote><p class="m-text-4 reviews__quote">“A photo every evening. By Wednesday I could see my reflection in the bonnet; by Friday I could see the street lamps in it.”</p></blockquote>
+          <p class="reviews__who"><span class="m-text">Hannah Reid</span><span class="m-text-3">2019 Range Rover</span></p>
+        </li>
+        <li class="reviews__card">
+          <blockquote><p class="m-text-4 reviews__quote">“Two years on, the coating still beads like the day I collected it. I wash it every other Sunday and that is all.”</p></blockquote>
+          <p class="reviews__who"><span class="m-text">Marcus Bell</span><span class="m-text-3">2021 estate, daily driver</span></p>
+        </li>
+        <li class="reviews__card">
+          <blockquote><p class="m-text-4 reviews__quote">“The cabin smelled of nothing when I got it back. No perfume, no gloss on the leather — just clean, which is what I asked for.”</p></blockquote>
+          <p class="reviews__who"><span class="m-text">Priya Nair</span><span class="m-text-3">2014 Volvo V70</span></p>
+        </li>
+        <li class="reviews__card">
+          <blockquote><p class="m-text-4 reviews__quote">“One car at a time really means it. Nobody else’s car was in the room, and nobody rushed mine.”</p></blockquote>
+          <p class="reviews__who"><span class="m-text">Tom Hargreaves</span><span class="m-text-3">1972 MGB GT</span></p>
+        </li>
+        <li class="reviews__card">
+          <blockquote><p class="m-text-4 reviews__quote">“They talked me out of the most expensive package. That is why I went back with the second car.”</p></blockquote>
+          <p class="reviews__who"><span class="m-text">Elena Rossi</span><span class="m-text-3">2018 hatchback</span></p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- faq: six questions in native details elements beside a heading -->
+<section id="faq" class="faq" data-8b-section="faq">
+  <div class="faq__grid">
+    <div class="faq__head">
+      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Questions</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <h2 class="m-text-2">What owners ask before booking.</h2>
+    </div>
+    <div class="faq__list" data-8b-items>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="m-text-4">How long will you have my car?</span><span class="faq__sign" aria-hidden="true"></span></summary>
+        <p class="m-text faq__a">Five working days for a full treatment, one to three for a single one. We agree the dates at the inspection and keep them.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="m-text-4">Will every scratch come out?</span><span class="faq__sign" aria-hidden="true"></span></summary>
+        <p class="m-text faq__a">We remove what the clear coat allows. A scratch through to the colour can be made much less visible, not erased — we show you which is which under the lamps before we start.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="m-text-4">How long does a ceramic coating last?</span><span class="faq__sign" aria-hidden="true"></span></summary>
+        <p class="m-text faq__a">Ours carries a five-year warranty with a free yearly check. How long it really lasts depends on washing, so we show you how at handover.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="m-text-4">Can I still use a car wash?</span><span class="faq__sign" aria-hidden="true"></span></summary>
+        <p class="m-text faq__a">Please avoid brushes. A touchless jet wash is fine in a pinch; a two-bucket hand wash, or our maintenance wash, is better.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="m-text-4">Do you collect the car?</span><span class="faq__sign" aria-hidden="true"></span></summary>
+        <p class="m-text faq__a">Yes, on a covered trailer, within thirty miles of Manchester. It is free with any five-day treatment.</p>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q"><span class="m-text-4">What does an inspection cost?</span><span class="faq__sign" aria-hidden="true"></span></summary>
+        <p class="m-text faq__a">Nothing. It takes about forty minutes, and you leave with your paint readings whether you book or not.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- aftercare: a sage-ground statement with three rules, a maintenance wash offer and a photo of a towel on a bonnet (animation: scene:aftercare-haze) -->
+<section id="aftercare" class="care" data-8b-section="aftercare">
+  <div class="care__grid">
+    <div class="care__text">
+      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Aftercare</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <h2 class="m-text-2 care__statement" data-8b-split="words">A coating is not armour. Wash it gently, dry it softly, and the gloss you collected is the gloss you keep.</h2>
+      <ul class="care__rules" data-8b-items>
+        <li><span class="care__marker" aria-hidden="true"></span><span class="m-text">Two buckets, a clean mitt, never a brush.</span></li>
+        <li><span class="care__marker" aria-hidden="true"></span><span class="m-text">Rinse before you touch; dry with a plush towel.</span></li>
+        <li><span class="care__marker" aria-hidden="true"></span><span class="m-text">Bring it back once a year — the check is free.</span></li>
+      </ul>
+      <div class="care__offer">
+        <p class="m-text-4">Maintenance wash every six to eight weeks, £95.</p>
+        <a class="m-link" href="#contact"><span class="m-link__label">Book a maintenance wash</span></a>
+      </div>
+    </div>
+    <figure class="care__photo"><img src="https://images.unsplash.com/photo-1761934657948-708146148588?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8bWljcm9maWJlciUyMHRvd2VsJTIwY2FyfGVufDF8MHx8fDE3OTEzODEwNzR8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=750&amp;q=60" alt="A grey microfibre towel folded on the glossy black bonnet of a car" width="1600" height="1067" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- contact: booking form beside the studio details: address, hours, phone, email -->
+<section id="contact" class="contact" data-8b-section="contact">
+  <div class="contact__grid">
+    <div class="contact__head">
+      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Book an inspection</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <h2 class="m-text-2">Forty minutes under the lamps.</h2>
+      <p class="m-text">The inspection is free. You leave with paint readings, photos of anything we find and a fixed price. Tell us about the car and we will call to agree a time.</p>
+    </div>
+    <form data-8b-placeholder="form" class="contact__form" action="#" method="post">
+      <label class="m-field"><span class="m-field__label">Name</span><input class="m-field__input" name="name" type="text" autocomplete="name" required></label>
+      <label class="m-field"><span class="m-field__label">Phone</span><input class="m-field__input" name="phone" type="tel" autocomplete="tel"></label>
+      <label class="m-field"><span class="m-field__label">Email</span><input class="m-field__input" name="email" type="email" autocomplete="email"></label>
+      <label class="m-field"><span class="m-field__label">Car — make, model, year</span><input class="m-field__input" name="car" type="text"></label>
+      <label class="m-field"><span class="m-field__label">Treatment</span><select class="m-field__input" name="treatment"><option>Not sure yet</option><option>Paint correction</option><option>Ceramic coating</option><option>Interior care</option><option>Full five-day treatment</option></select></label>
+      <label class="m-field"><span class="m-field__label">When</span><select class="m-field__input" name="when"><option>As soon as possible</option><option>Next month</option><option>In two to three months</option></select></label>
+      <label class="m-field contact__wide"><span class="m-field__label">Anything we should know</span><textarea class="m-field__input" name="notes" rows="4"></textarea></label>
+      <div class="contact__send contact__wide">
+        <button class="m-btn" type="submit"><span class="m-btn__label">Request an inspection</span></button>
+        <p class="m-text contact__status" role="status" data-sent="Thank you — we will call within one working day to agree a time." data-error="Please add your name and a phone number or an email address."></p>
+      </div>
+    </form>
+    <dl class="contact__info">
+      <div><dt class="m-text-3">Studio</dt><dd class="m-text">Unit 4, Example Works<br>Ancoats, Manchester M4 0ZZ</dd></div>
+      <div><dt class="m-text-3">Hours</dt><dd class="m-text">Monday to Friday, 8:00–18:00<br>Saturday by appointment</dd></div>
+      <div><dt class="m-text-3">Phone</dt><dd><a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000"><span class="m-link__label">0161 000 0000</span></a></dd></div>
+      <div><dt class="m-text-3">Email</dt><dd><a data-8b-placeholder="email" class="m-link" href="mailto:studio@vernis.example"><span class="m-link__label">studio@vernis.example</span></a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<!-- footer: footer with the wordmark across the width, address, hours, contact, page links and legal lines (animation: scene:footer-mark) -->
+<footer id="footer" class="footer" data-8b-section="footer">
+  <div class="footer__mark-box">
+    <p class="m-text-5 footer__mark" style="--len:6" aria-hidden="true">Vernis</p>
+  </div>
+  <div class="footer__grid">
+    <div class="footer__col">
+      <p class="m-text-3">Studio</p>
+      <p class="m-text">Unit 4, Example Works<br>Ancoats, Manchester M4 0ZZ</p>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-3">Hours</p>
+      <p class="m-text">Mon–Fri 8:00–18:00<br>Saturday by appointment</p>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-3">Contact</p>
+      <a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000"><span class="m-link__label">0161 000 0000</span></a>
+      <a data-8b-placeholder="email" class="m-link" href="mailto:studio@vernis.example"><span class="m-link__label">studio@vernis.example</span></a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-3">Pages</p>
+      <a class="m-link" href="#treatments"><span class="m-link__label">Treatments</span></a>
+      <a class="m-link" href="#process"><span class="m-link__label">Process</span></a>
+      <a class="m-link" href="#contact"><span class="m-link__label">Book</span></a>
+    </div>
+    <div class="footer__legal">
+      <p class="m-text-3">© 2026 Vernis Detail Studio Ltd · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+      <p class="m-text-3">Registered in England, no. 00000000</p>
+    </div>
+  </div>
+</footer>
+
+<script data-8b-part="8b">
+(() => {
+const root = document.documentElement;
+const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
+&& CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
+const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
+const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const measures = new Set();
+let queued = false;
+const measure = fn => { measures.add(fn); guard('measure', fn); };
+const remeasure = () => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; measures.forEach(fn => guard('measure', fn)); }); };
+const box = element => {
+if (!(element instanceof HTMLElement)) { const r = element.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }; }
+let x = 0, y = 0, node = element;
+while (node) { x += node.offsetLeft; y += node.offsetTop; node = node.offsetParent; }
+return { x, y, w: element.offsetWidth, h: element.offsetHeight };
+};
+let settled;
+window.motionReady = new Promise(resolve => { settled = resolve; });
+
+ready(() => {
+if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+const n = Math.max(0, parseInt(count, 10) || 0);
+const sources = mode === 'children' ? [...element.children] : [element];
+const clean = copy => {
+copy.removeAttribute('data-8b-copies');
+copy.setAttribute('aria-hidden', 'true');
+copy.setAttribute('inert', '');
+copy.classList.add('is-copy');
+[copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
+[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
+if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
+};
+sources.forEach(source => { source.style.setProperty('--copy', 0); source.style.setProperty('--copies', n); });
+let anchor = element;
+for (let k = 1; k <= n; k++) {
+const made = sources.map(source => { const copy = source.cloneNode(true); clean(copy); copy.style.setProperty('--copy', k); return copy; });
+if (mode === 'children') element.append(...made);
+else { anchor.after(made[0]); anchor = made[0]; }
+}
+}));
+
+new ResizeObserver(remeasure).observe(document.body);
+document.fonts.ready.then(remeasure);
+addEventListener('load', remeasure);
+
+guard('box', () => {
+const boxes = [...document.querySelectorAll('[data-8b-box]')];
+measure(() => {
+const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
+for (const element of boxes) {
+const section = element.closest('[data-8b-section]') || root;
+if (!bases.has(section)) bases.set(section, box(section));
+const own = box(element), base = bases.get(section);
+const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
+for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+const [name, where] = token.split('@');
+const target = where === 'section' ? section : where === 'html' ? root : element;
+for (const [key, value] of Object.entries(values)) {
+const rounded = Math.round(value * 100) / 100;
+writes.push([target, `--${name}-${key}`, rounded + 'px'], [target, `--${name}-${key}-n`, rounded]);
+}
+}
+}
+for (const [target, name, value] of writes) target.style.setProperty(name, value);
+});
+});
+
+if (live && matchMedia('(pointer: fine)').matches) guard('wheel', () => {
+let target = scrollY, current = scrollY, last = 0, running = false;
+const inner = (node, dy) => {
+for (; node && node !== document.body && node !== root; node = node.parentElement) {
+if (!/(auto|scroll)/.test(getComputedStyle(node).overflowY) || node.scrollHeight <= node.clientHeight) continue;
+if (dy > 0 ? node.scrollTop + node.clientHeight < node.scrollHeight - 1 : node.scrollTop > 0) return true;
+}
+return false;
+};
+const step = now => {
+current += (target - current) * (1 - Math.exp(-5.3 * Math.min(0.05, (now - last) / 1000)));
+last = now;
+if (Math.abs(target - current) < 0.5) current = target;
+scrollTo({ top: current, behavior: 'instant' });
+if (current !== target) requestAnimationFrame(step); else running = false;
+};
+addEventListener('wheel', event => {
+if (event.ctrlKey || document.querySelector(':popover-open') || Math.abs(event.deltaX) > Math.abs(event.deltaY) || inner(event.target, event.deltaY)) return;
+event.preventDefault();
+if (!running) target = current = scrollY;
+const unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? innerHeight : 1;
+target = Math.max(0, Math.min(root.scrollHeight - innerHeight, target + event.deltaY * unit * 0.95));
+if (!running) { running = true; last = performance.now(); requestAnimationFrame(step); }
+}, { passive: false });
+});
+
+if (live) guard('enter', () => {
+const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+let checking = false;
+const check = () => {
+checking = false;
+pending = pending.filter(item => { const out = item.y >= scrollY + innerHeight * item.at; item.element.classList.toggle('is-in', !out); return out || item.back; });
+};
+const queue = () => { if (!checking) { checking = true; requestAnimationFrame(check); } };
+measure(() => { pending.forEach(item => { item.y = box(item.element).y; }); queue(); });
+addEventListener('scroll', queue, { passive: true });
+});
+
+if (live) guard('split', () => {
+sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
+const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
+const split = element => {
+const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
+const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
+while (walker.nextNode()) texts.push(walker.currentNode);
+let index = 0;
+for (const node of texts) {
+const fragment = document.createDocumentFragment();
+for (const piece of node.data.split(/(\s+)/)) {
+if (!piece) continue;
+if (/^\s+$/.test(piece)) { fragment.append(piece); continue; }
+const word = span('w');
+if (mode === 'chars') {
+word.setAttribute('aria-hidden', 'true');
+for (const part of segmenter.segment(piece)) { const c = span('c', part.segment); c.style.setProperty('--i', index++); word.append(c); }
+} else { word.textContent = piece; if (mode === 'words') word.style.setProperty('--i', index++); }
+fragment.append(word);
+}
+node.replaceWith(fragment);
+}
+if (mode === 'chars') element.append(span('kit-sr', element.textContent.replace(/\s+/g, ' ').trim()));
+if (mode === 'lines') {
+const lines = [];
+let top = null;
+for (const child of [...element.childNodes]) {
+const probe = child.nodeType === 1 ? child : null;
+const y = probe ? probe.getBoundingClientRect().top : top;
+if (probe && (top === null || Math.abs(y - top) > 2)) { lines.push([]); top = y; }
+if (!lines.length) lines.push([]);
+lines.at(-1).push(child);
+}
+lines.forEach((nodes, i) => { const line = span('line'), inner = span('line__in'); line.style.setProperty('--i', i); nodes[0].before(line); inner.append(...nodes); line.append(inner); });
+index = lines.length;
+widths.set(element, element.clientWidth);
+}
+element.style.setProperty('--n', index);
+if (again) element.getAnimations({ subtree: true }).forEach(animation => { if (animation.timeline === document.timeline) try { animation.finish(); } catch {} });
+};
+const pending = [];
+let busy = false;
+const drain = () => {
+if (busy) return;
+const element = pending.shift();
+if (!element) return;
+busy = true;
+setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
+};
+const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
+document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+});
+
+if (live) guard('loops', () => {
+sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+const seen = new Set(), loops = new Map(), started = new Set();
+let looking = false;
+const watch = new IntersectionObserver(entries => {
+entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
+loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+});
+const look = animations => animations.forEach(animation => {
+const element = animation.effect?.target;
+if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
+const section = element.closest('[data-8b-section],section,header,footer') || element;
+loops.set(element, section); watch.observe(element); watch.observe(section);
+});
+look(document.getAnimations());
+addEventListener('load', () => look(document.getAnimations()));
+document.addEventListener('animationstart', event => {
+started.add(event.target);
+if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; started.forEach(element => look(element.getAnimations({ subtree: true }))); started.clear(); }); }
+}, true);
+});
+
+document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+let after = 0, last = scrollY, travel = 0, frame = 0;
+measure(() => {
+const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
+else if (/px$|^\d/.test(value)) after = parseFloat(value);
+else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
+});
+const update = () => {
+frame = 0;
+const y = scrollY, dy = y - last;
+last = y;
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
+travel += dy;
+if (travel > 6) bar.setAttribute('data-8b-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+};
+addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
+bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+update();
+}));
+
+document.addEventListener('click', event => {
+const link = event.target.closest?.('a[href]');
+const open = link?.closest(':popover-open');
+if (open) open.hidePopover();
+});
+
+if (live) document.fonts.ready.then(() => requestAnimationFrame(() => requestAnimationFrame(settled))); else settled();
+});
+})();
+</script>
+</body>
+</html>
