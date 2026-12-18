@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/vernis/
-  Source: https://github.com/8bsite/car-detailing-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vernis — Paint correction, ceramic coating and interior care in Manchester · Demo by Digital Motion</title>
 <meta name="description" content="Vernis is a detail studio in Ancoats, Manchester: paint correction, ceramic coating and interior care, one car at a time, with paint readings on every panel.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Vernis — Paint correction, ceramic coating and interior care in Manchester">
 <meta property="og:description" content="Vernis is a detail studio in Ancoats, Manchester: paint correction, ceramic coating and interior care, one car at a time, with paint readings on every panel.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/tiktoksans/v8/70luu7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhggMrrhDPeNAHtMV7v5dBNB5M.woff2" as="font" type="font/woff2" crossorigin>
@@ -377,10 +370,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #0f0f0f;
@@ -399,7 +392,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @layer base {
 @font-face { font-family: "TikTok Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 124%; ascent-override: 80.7%; descent-override: 24.2%; line-gap-override: 0%; }
 @font-face { font-family: "Google Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 100.1%; ascent-override: 96.9%; descent-override: 29%; line-gap-override: 0%; }
@@ -416,12 +409,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-2); font-size: 16px; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-transform: none; font-style: normal; }
 
@@ -469,11 +462,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 </style>
-<style data-8b-part="section:nav">
+<style data-site-part="section:nav">
 @layer sections {
 #nav { position: fixed; inset: 0 0 auto; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 64px; padding: 0 var(--space-1); color: var(--color-2); transition: transform .5s cubic-bezier(.65, 0, .2, 1), background-color .4s; }
 :root #nav:where(#nav:has(> .nav-mark-1):has(> .nav-mark-1.is-in)) { background: color-mix(in srgb, var(--color-1) 90%, transparent); }
-:root #nav:where(#nav[data-8b-hidden]) { transform: translateY(-101%); }
+:root #nav:where(#nav[data-site-hidden]) { transform: translateY(-101%); }
 #nav .nav__logo { font-size: 19px; line-height: 1; color: var(--color-2); text-decoration: none; padding: 8px 0; }
 #nav .nav__list { display: flex; gap: clamp(16px, 2.4vw, 34px); }
 #nav .nav__toggle { display: none; }
@@ -493,7 +486,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 @layer base { #nav :where(#menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
 #opening { position: relative; background: var(--color-1); overflow-x: clip; }
 #opening .opening__one { position: relative; z-index: 2; display: grid; grid-template-rows: auto 1fr auto; min-height: 100svh; padding: 92px var(--space-1) 36px; }
@@ -533,9 +526,9 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 @keyframes opening-shine-text { 0% { transform: translateX(20cqw); } 52%, 100% { transform: translateX(-100cqw); } }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 </style>
-<style data-8b-part="section:treatments">
+<style data-site-part="section:treatments">
 @layer sections {
 #treatments { padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #treatments .treat__head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 26px; margin-bottom: clamp(56px, 7vw, 100px); }
@@ -556,7 +549,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:measure">
+<style data-site-part="section:measure">
 @layer sections {
 #measure { padding: var(--space-2) var(--space-1); background: var(--color-4); }
 #measure .measure__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 56px; }
@@ -582,7 +575,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:work">
+<style data-site-part="section:work">
 @layer sections {
 #work { padding: var(--space-2) var(--space-1); background: var(--color-1); overflow-x: clip; }
 #work .work__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: clamp(56px, 7vw, 104px); }
@@ -609,7 +602,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:studio">
+<style data-site-part="section:studio">
 @layer sections {
 #studio { padding: var(--space-2) var(--space-1); background: var(--color-4); }
 #studio .studio__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 44px; align-items: center; }
@@ -625,7 +618,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:process">
+<style data-site-part="section:process">
 @layer sections {
 #process { padding: var(--space-2) var(--space-1) clamp(72px, 8vw, 120px); background: var(--color-1); }
 #process .process__head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 26px; margin-bottom: clamp(48px, 6vw, 88px); }
@@ -646,7 +639,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:reviews">
+<style data-site-part="section:reviews">
 @layer sections {
 #reviews { background: color-mix(in srgb, var(--color-8) calc(var(--reviews-shift, 0) * 100%), var(--color-4)); overflow-x: clip; }
 #reviews .reviews__stage { padding: var(--space-2) 0; }
@@ -661,7 +654,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
 #faq { padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #faq .faq__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 40px; }
@@ -681,7 +674,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:aftercare">
+<style data-site-part="section:aftercare">
 @layer sections {
 #aftercare { padding: var(--space-2) var(--space-1); background: var(--color-5); overflow-x: clip; }
 #aftercare .care__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 48px; align-items: start; }
@@ -699,7 +692,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
 #contact { padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #contact .contact__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 56px; }
@@ -720,7 +713,7 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { position: relative; padding: clamp(72px, 9vw, 120px) var(--space-1) 32px; background: var(--color-1); border-top: 1px solid var(--color-7); }
 #footer .footer__mark-box { container-type: inline-size; }
@@ -740,35 +733,35 @@ textarea.m-field__input { min-height: 112px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --motion-clarify-x { syntax: '<number>'; inherits: true; initial-value: 100; }
 @property --motion-clarify-line { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --motion-bracket-p { syntax: '<number>'; inherits: true; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer layout {
-  :where([data-8b-motion~="clarify"]) { position: relative; container-type: inline-size; }
-  :where([data-8b-motion~="clarify"])::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, color-mix(in srgb, var(--color-2) 30%, transparent), color-mix(in srgb, var(--color-3) 22%, transparent)); clip-path: inset(0 0 0 calc(var(--clarify-x, 0) * 1%)); pointer-events: none; }
-  :where([data-8b-motion~="clarify"])::before { content: ""; position: absolute; top: 0; bottom: 0; left: -1px; z-index: 3; width: 2px; background: var(--color-2); opacity: var(--clarify-line, 1); transform: translateX(calc(var(--clarify-x, 0) * 1cqw)); pointer-events: none; }
+  :where([data-site-motion~="clarify"]) { position: relative; container-type: inline-size; }
+  :where([data-site-motion~="clarify"])::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, color-mix(in srgb, var(--color-2) 30%, transparent), color-mix(in srgb, var(--color-3) 22%, transparent)); clip-path: inset(0 0 0 calc(var(--clarify-x, 0) * 1%)); pointer-events: none; }
+  :where([data-site-motion~="clarify"])::before { content: ""; position: absolute; top: 0; bottom: 0; left: -1px; z-index: 3; width: 2px; background: var(--color-2); opacity: var(--clarify-line, 1); transform: translateX(calc(var(--clarify-x, 0) * 1cqw)); pointer-events: none; }
 }
 @layer scenes {
 html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.0266 18.8%, 0.0456 22.5%, 0.0703 26%, 0.1006 29.3%, 0.1373 32.5%, 0.1745 35.2%, 0.216 37.8%, 0.2638 40.4%, 0.3158 42.9%, 0.3645 45%, 0.4153 47%, 0.462 48.7%, 0.5521 51.8%, 0.6132 54.1%, 0.6753 56.7%, 0.7303 59.3%, 0.7822 62.1%, 0.8285 65%, 0.8689 68%, 0.9034 71.1%, 0.9289 73.9%, 0.9507 76.9%, 0.968 80%, 0.9814 83.3%, 0.9906 86.7%, 0.9965 90.4%, 0.9993 94.5%, 1); }
-[data-8b-motion~="clarify"] { animation-name: motion-clarify---clarify-x, motion-clarify---clarify-line; --clarify-x: var(--motion-clarify-x); --clarify-line: var(--motion-clarify-line); animation-duration: 1.15s, 0.3s; animation-delay: 0s, 1s; animation-timing-function: var(--ease-power2-inout), linear; animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="clarify"].is-in { animation-play-state: running; }
+[data-site-motion~="clarify"] { animation-name: motion-clarify---clarify-x, motion-clarify---clarify-line; --clarify-x: var(--motion-clarify-x); --clarify-line: var(--motion-clarify-line); animation-duration: 1.15s, 0.3s; animation-delay: 0s, 1s; animation-timing-function: var(--ease-power2-inout), linear; animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="clarify"].is-in { animation-play-state: running; }
 @keyframes motion-clarify---clarify-x { 0% { --motion-clarify-x: 0; } 100% { --motion-clarify-x: 100; } }
 @keyframes motion-clarify---clarify-line { 0% { --motion-clarify-line: 1; } 99.998% { --motion-clarify-line: 0.000333; } 100% { --motion-clarify-line: 0; } }
 html { --ease-power3-inout: linear(0, 0 2.5%, 0.0001 5%, 0.0003 7.5%, 0.0008 10%, 0.002 12.5%, 0.004 15%, 0.0075 17.5%, 0.0128 20%, 0.0205 22.5%, 0.0313 25%, 0.0458 27.5%, 0.0648 30%, 0.0893 32.5%, 0.12 35%, 0.1582 37.5%, 0.2048 40%, 0.261 42.5%, 0.3281 45%, 0.4073 47.5%, 0.5 50%, 0.5927 52.5%, 0.672 55%, 0.739 57.5%, 0.7952 60%, 0.8418 62.5%, 0.88 65%, 0.9107 67.5%, 0.9352 70%, 0.9542 72.5%, 0.9688 75%, 0.9795 77.5%, 0.9872 80%, 0.9925 82.5%, 0.996 85%, 0.998 87.5%, 0.9992 90%, 0.9997 92.5%, 1 95%, 1 97.5%, 1); }
-[data-8b-motion~="bracket"] { animation-name: motion-bracket; animation-duration: 0.75s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: backwards; animation-play-state: paused; }
-[data-8b-motion~="bracket"] > .m-cap__label { animation-name: motion-bracket-label; animation-duration: 0.75s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: backwards; animation-play-state: paused; }
-[data-8b-motion~="bracket"].is-in, [data-8b-motion~="bracket"].is-in > .m-cap__label { animation-play-state: running; }
-[data-8b-motion~="bracket"] > .m-cap__bracket:first-child { translate: calc(var(--motion-bracket-p) * (var(--motion-bracket-w, 0px) / 2 - 100% - 0.6em + 6px)) 0; }
-[data-8b-motion~="bracket"] > .m-cap__bracket:last-child { translate: calc(var(--motion-bracket-p) * (100% + 0.6em - 6px - var(--motion-bracket-w, 0px) / 2)) 0; }
+[data-site-motion~="bracket"] { animation-name: motion-bracket; animation-duration: 0.75s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: backwards; animation-play-state: paused; }
+[data-site-motion~="bracket"] > .m-cap__label { animation-name: motion-bracket-label; animation-duration: 0.75s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: backwards; animation-play-state: paused; }
+[data-site-motion~="bracket"].is-in, [data-site-motion~="bracket"].is-in > .m-cap__label { animation-play-state: running; }
+[data-site-motion~="bracket"] > .m-cap__bracket:first-child { translate: calc(var(--motion-bracket-p) * (var(--motion-bracket-w, 0px) / 2 - 100% - 0.6em + 6px)) 0; }
+[data-site-motion~="bracket"] > .m-cap__bracket:last-child { translate: calc(var(--motion-bracket-p) * (100% + 0.6em - 6px - var(--motion-bracket-w, 0px) / 2)) 0; }
 @keyframes motion-bracket { from { --motion-bracket-p: 1; } to { --motion-bracket-p: 0; } }
 @keyframes motion-bracket-label { from { clip-path: inset(0% 50% 0% 50%); } to { clip-path: inset(0% 0% 0% 0%); } }
-[data-8b-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
+[data-site-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
 }
 }
 </style>
-<style data-8b-part="scene:treatments-focus" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:treatments-focus" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0313 12.5%, 0.0487 15.6%, 0.0699 18.7%, 0.095 21.8%, 0.125 25%, 0.1602 28.3%, 0.201 31.7%, 0.2464 35.1%, 0.2964 38.5%, 0.3478 41.7%, 0.4032 44.9%, 0.4551 47.7%, 0.5713 53.7%, 0.6163 56.2%, 0.6589 58.7%, 0.7066 61.7%, 0.7508 64.7%, 0.7913 67.7%, 0.8295 70.8%, 0.8689 74.4%, 0.9041 78.1%, 0.933 81.7%, 0.9574 85.4%, 0.9758 89%, 0.9893 92.7%, 0.9973 96.3%, 1); --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.0266 18.8%, 0.0456 22.5%, 0.0703 26%, 0.1006 29.3%, 0.1373 32.5%, 0.1745 35.2%, 0.216 37.8%, 0.2638 40.4%, 0.3158 42.9%, 0.3645 45%, 0.4153 47%, 0.462 48.7%, 0.5521 51.8%, 0.6132 54.1%, 0.6753 56.7%, 0.7303 59.3%, 0.7822 62.1%, 0.8285 65%, 0.8689 68%, 0.9034 71.1%, 0.9289 73.9%, 0.9507 76.9%, 0.968 80%, 0.9814 83.3%, 0.9906 86.7%, 0.9965 90.4%, 0.9993 94.5%, 1); }
@@ -783,7 +776,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:measure-scan" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:measure-scan" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --measure-scan-p { syntax: '<number>'; inherits: false; initial-value: 0; }
 @property --measure-flag { syntax: '<number>'; inherits: true; initial-value: 1; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
@@ -805,7 +798,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:work-drift" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:work-drift" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #work .work__grid > .work__item, #work .work__grid > article:nth-of-type(3) > .work__media > img { animation-timeline: --work-item; animation-range: cover 0% cover 50%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
@@ -823,7 +816,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:process-week" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:process-week" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --process-p { syntax: '<number>'; inherits: true; initial-value: 1; }
 @property --process-figure-process-shot-tx { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --process-figure-process-shot-ty { syntax: '<number>'; inherits: false; initial-value: 0; }
@@ -869,7 +862,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:reviews-stair" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:reviews-stair" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --reviews-p { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --reviews-shift { syntax: '<number>'; inherits: true; initial-value: 1; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
@@ -892,7 +885,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:aftercare-haze" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:aftercare-haze" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #aftercare .care__photo { view-timeline: --aftercare-t1 block; view-timeline-inset: 0; }
@@ -909,7 +902,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:footer-mark" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:footer-mark" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #footer { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
@@ -918,7 +911,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:opening-assembly" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening-assembly" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --opening-haze { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --opening-line { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --opening-sweep { syntax: '<number>'; inherits: true; initial-value: 0; }
@@ -969,7 +962,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </head>
 <body>
 <!-- navigation: fixed bar: wordmark, five section links in the page's own link style, Menu button on phones with a full-screen overlay -->
-<header id="nav" class="nav" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="136px">
+<header id="nav" class="nav" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="136px">
   <a class="m-text-5 nav__logo" href="#opening" aria-label="Vernis, back to the top">Vernis</a>
   <nav aria-label="Main">
     <ul class="nav__list">
@@ -993,13 +986,13 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <li><a class="m-text-2" href="#studio">Studio</a></li>
       <li><a class="m-text-2" href="#contact">Book</a></li>
     </ul>
-    <p class="m-text nav__overlay-foot">Unit 4, Example Works, Ancoats, Manchester M4 0ZZ · <a data-8b-placeholder="phone" href="tel:+441610000000">0161 000 0000</a></p>
+    <p class="m-text nav__overlay-foot">Unit 4, Example Works, Ancoats, Manchester M4 0ZZ · <a data-site-placeholder="phone" href="tel:+441610000000">0161 000 0000</a></p>
   </div>
-<span class="mark nav-mark-1" data-8b-motion="mark" data-8b-enter="0% toggle" style="top: 24px" aria-hidden="true" hidden></span></header>
+<span class="mark nav-mark-1" data-site-motion="mark" data-site-enter="0% toggle" style="top: 24px" aria-hidden="true" hidden></span></header>
 
 <main id="main">
 <!-- opening: two screens: a wide wordmark with headline, intro, two actions and an address caption, then a framed photo of a car in a tunnel of light with a claim and three tags (animation: scene:opening-assembly) -->
-<section id="opening" class="opening" data-8b-section="opening">
+<section id="opening" class="opening" data-site-section="opening">
   <div class="opening__one">
     <div class="opening__mark-box">
       <p class="m-text-5 opening__mark" style="--len:6"><span class="opening__word">Vernis</span><span class="opening__shine" aria-hidden="true"><span class="opening__shine-text">Vernis</span></span></p>
@@ -1023,7 +1016,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     <div class="opening__stage">
       <figure class="opening__frame">
         <img loading="lazy" class="opening__img" src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="A dark car standing in a tunnel of white light panels, every panel line reflected in its paint" width="1600" height="900">
-        <div class="opening__tiles" aria-hidden="true" data-8b-items data-8b-fixed="24">
+        <div class="opening__tiles" aria-hidden="true" data-site-items data-site-fixed="24">
           <div class="opening__tile" style="--opening-spread: 1.60396; --opening-lift: 0.86824; --opening-drift: -0.39748; --opening-scale: 0.63315; --opening-turn: -3.10209; --opening-delay: 0.04388"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
           <div class="opening__tile" style="--opening-spread: 1.30074; --opening-lift: 0.51472; --opening-drift: 0.97804; --opening-scale: 0.36059; --opening-turn: 2.32384; --opening-delay: 0.10579"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
           <div class="opening__tile" style="--opening-spread: 2.05724; --opening-lift: 0.54506; --opening-drift: 0.07468; --opening-scale: 0.4654; --opening-turn: 4.97035; --opening-delay: 0.10546"><img src="https://images.unsplash.com/photo-1755230838541-98bd1195d5bf?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1570&amp;q=60" alt="" decoding="async" loading="lazy"></div>
@@ -1052,7 +1045,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       </figure>
       <div class="opening__statement">
         <p class="m-text-4 opening__claim">Corrected panel by panel, sealed once, and handed back in a finish that reads like still water.</p>
-        <ul class="opening__facts" data-8b-items>
+        <ul class="opening__facts" data-site-items>
           <li class="m-tag">Paint read on every panel</li>
           <li class="m-tag">Five days in the studio</li>
           <li class="m-tag">Five-year coating</li>
@@ -1062,13 +1055,13 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- treatments: three tall rows: treatment name in the wide face, lead, text, time in the studio, price from, and a photo (animation: scene:treatments-focus) -->
-<section id="treatments" class="treat" data-8b-section="treatments">
+<section id="treatments" class="treat" data-site-section="treatments">
   <div class="treat__head">
-    <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Treatments</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+    <p class="m-cap" data-site-motion="bracket" data-site-enter="90%" data-site-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Treatments</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
     <h2 class="m-text-2 treat__title">Three treatments, one standard of light.</h2>
     <p class="m-text treat__intro">Every car starts with an inspection under daylight lamps. From there we agree one treatment or a combination, and a price that does not move once the car is in.</p>
   </div>
-  <ol class="treat__list" data-8b-items data-8b-fixed="3">
+  <ol class="treat__list" data-site-items data-site-fixed="3">
     <li class="treat__row">
       <div class="treat__name-box"><h3 class="m-text-6 treat__name" style="--len:16">Paint correction</h3></div>
       <div class="treat__body">
@@ -1109,16 +1102,16 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- measure: a sheet of twelve panels with paint depth in microns and a bar for each; one flagged as resprayed (animation: scene:measure-scan) -->
-<section id="measure" class="measure" data-8b-section="measure">
+<section id="measure" class="measure" data-site-section="measure">
   <div class="measure__grid">
     <div class="measure__head">
-      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Paint readings</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <p class="m-cap" data-site-motion="bracket" data-site-enter="90%" data-site-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Paint readings</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
       <h2 class="m-text-2">We read the paint before we cut it.</h2>
       <p class="m-text">Clear coat is thinner than a sheet of paper. Before a polisher touches the car we take a gauge reading on every panel, so correction stops where the clear coat says stop. The readings go home with you — these are from an estate that came in last month.</p>
     </div>
     <div class="measure__sheet">
       <p class="m-text-3 measure__legend"><span>Panel</span><span>Paint depth</span><span>Microns</span></p>
-      <ol class="measure__rows" data-8b-items data-8b-fixed="12" data-8b-box="measure-rows@section">
+      <ol class="measure__rows" data-site-items data-site-fixed="12" data-site-box="measure-rows@section">
         <li class="measure__row" style="--measure-v:118"><span class="m-text">Bonnet</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="118">118 µm</data></li>
         <li class="measure__row" style="--measure-v:124"><span class="m-text">Roof</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="124">124 µm</data></li>
         <li class="measure__row" style="--measure-v:112"><span class="m-text">Tailgate</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="112">112 µm</data></li>
@@ -1133,57 +1126,57 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
         <li class="measure__row" style="--measure-v:98"><span class="m-text">Rear bumper</span><span class="measure__bar" aria-hidden="true"><span class="measure__fill"></span></span><data class="m-text measure__value" value="98">98 µm</data></li>
       </ol>
       <p class="m-text measure__foot">Factory paint on this car: 95–130 µm. Bars to 240 µm.</p>
-      <span class="measure__scan" aria-hidden="true" data-8b-box="measure-scanline"></span>
+      <span class="measure__scan" aria-hidden="true" data-site-box="measure-scanline"></span>
     </div>
   </div>
 </section>
 
 <!-- work: an offset grid of five recent cars, each with two tags on the photo, a name and a description (animation: scene:work-drift) -->
-<section id="work" class="work" data-8b-section="work">
+<section id="work" class="work" data-site-section="work">
   <div class="work__head">
     <div class="work__head-text">
-      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Recent cars</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <p class="m-cap" data-site-motion="bracket" data-site-enter="90%" data-site-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Recent cars</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
       <h2 class="m-text-2 work__title">Cars that left the studio this season.</h2>
     </div>
     <a class="m-link" href="#contact"><span class="m-link__label">Book a slot</span></a>
   </div>
-  <div class="work__grid" data-8b-items data-8b-fixed="5">
+  <div class="work__grid" data-site-items data-site-fixed="5">
     <article class="work__item" style="--work-article-work-item-translate-from-2: -67.5px; --work-article-work-item-translate-from-2-m: -22.5px">
-      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1784379926533-c84b04e6e808?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8Z3JlZW4lMjBjbGFzc2ljJTIwY2FyfGVufDF8MHx8fDE3OTEzODEwNDR8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=680&amp;q=60" alt="A light green 1970s 911 parked on cobblestones" width="1600" height="1200" loading="lazy"><ul class="work__tags"><li class="m-tag">Two-stage correction</li><li class="m-tag">Ceramic</li></ul></figure>
+      <figure class="work__media" data-site-motion="clarify" data-site-enter="78%"><img src="https://images.unsplash.com/photo-1784379926533-c84b04e6e808?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8Z3JlZW4lMjBjbGFzc2ljJTIwY2FyfGVufDF8MHx8fDE3OTEzODEwNDR8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=680&amp;q=60" alt="A light green 1970s 911 parked on cobblestones" width="1600" height="1200" loading="lazy"><ul class="work__tags"><li class="m-tag">Two-stage correction</li><li class="m-tag">Ceramic</li></ul></figure>
       <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>1973 911 T, light green</h3>
       <p class="m-text work__desc">Original paint, soft and thin in places. Eighteen microns taken off at most; every panel stayed above ninety-five.</p>
     </article>
     <article class="work__item" style="--work-article-work-item-translate-from-2: 150px; --work-article-work-item-translate-from-2-m: 50px">
-      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1645400379459-f6fd3d963fd4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=840&amp;q=60" alt="A black sports car lit from above in a dark room" width="1600" height="914" loading="lazy"><ul class="work__tags"><li class="m-tag">New-car prep</li><li class="m-tag">Ceramic</li></ul></figure>
+      <figure class="work__media" data-site-motion="clarify" data-site-enter="78%"><img src="https://images.unsplash.com/photo-1645400379459-f6fd3d963fd4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8ZGFyayUyMGNhciUyMGJvZHklMjByZWZsZWN0aW9uJTIwaGlnaGxpZ2h0c3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=840&amp;q=60" alt="A black sports car lit from above in a dark room" width="1600" height="914" loading="lazy"><ul class="work__tags"><li class="m-tag">New-car prep</li><li class="m-tag">Ceramic</li></ul></figure>
       <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>2023 coupé, black on black</h3>
       <p class="m-text work__desc">Dealer swirls on a car with three hundred miles. One-step polish, two coats, and a cover for the drive home.</p>
     </article>
     <article class="work__item" style="--work-article-work-item-translate-from-2: 75px; --work-article-work-item-translate-from-2-m: 25px">
-      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1786561047822-f4010b9b5a25?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8Y2xhc3NpYyUyMHNwb3J0cyUyMGNhciUyMGdhcmFnZXxlbnwxfDB8fHwxNzkxMzgxMDM5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=870&amp;q=60" alt="A blue 1960s convertible with a black soft top in a white garage" width="1600" height="1228" loading="lazy"><ul class="work__tags"><li class="m-tag">Single-stage polish</li><li class="m-tag">Interior</li></ul></figure>
+      <figure class="work__media" data-site-motion="clarify" data-site-enter="78%"><img src="https://images.unsplash.com/photo-1786561047822-f4010b9b5a25?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8Y2xhc3NpYyUyMHNwb3J0cyUyMGNhciUyMGdhcmFnZXxlbnwxfDB8fHwxNzkxMzgxMDM5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=870&amp;q=60" alt="A blue 1960s convertible with a black soft top in a white garage" width="1600" height="1228" loading="lazy"><ul class="work__tags"><li class="m-tag">Single-stage polish</li><li class="m-tag">Interior</li></ul></figure>
       <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>1966 convertible, Nassau blue</h3>
       <p class="m-text work__desc">Lacquer that had not seen a polisher in decades, on a bonnet that had seen too much sun. Finished by hand, the hood cleaned and proofed.</p>
     </article>
     <article class="work__item" style="--work-article-work-item-translate-from-2: -67.5px; --work-article-work-item-translate-from-2-m: -22.5px">
-      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1783108884066-fa83b4b4612f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8Y2xhc3NpYyUyMHNwb3J0cyUyMGNhciUyMGdhcmFnZXxlbnwxfDB8fHwxNzkxMzgxMDM5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=720&amp;q=60" alt="A black vintage roadster parked in an underground garage" width="1600" height="1067" loading="lazy"><ul class="work__tags"><li class="m-tag">Hand refinement</li><li class="m-tag">Leather</li></ul></figure>
+      <figure class="work__media" data-site-motion="clarify" data-site-enter="78%"><img src="https://images.unsplash.com/photo-1783108884066-fa83b4b4612f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8Y2xhc3NpYyUyMHNwb3J0cyUyMGNhciUyMGdhcmFnZXxlbnwxfDB8fHwxNzkxMzgxMDM5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=720&amp;q=60" alt="A black vintage roadster parked in an underground garage" width="1600" height="1067" loading="lazy"><ul class="work__tags"><li class="m-tag">Hand refinement</li><li class="m-tag">Leather</li></ul></figure>
       <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>1952 roadster, black</h3>
       <p class="m-text work__desc">No machine near seventy-year-old paint. Refined by hand over three days; the leather cleaned and fed twice.</p>
     </article>
     <article class="work__item" style="--work-article-work-item-translate-from-2: 150px; --work-article-work-item-translate-from-2-m: 50px">
-      <figure class="work__media" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1667878604760-ea68d0fd321f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Y2xhc3NpYyUyMHNwb3J0cyUyMGNhciUyMGdhcmFnZXxlbnwxfDB8fHwxNzkxMzgxMDM5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=650&amp;q=60" alt="An olive 911 alone in a wide concrete garage, seen from above" width="1600" height="1067" loading="lazy"><ul class="work__tags"><li class="m-tag">Wet sanding</li><li class="m-tag">Three-stage</li></ul></figure>
+      <figure class="work__media" data-site-motion="clarify" data-site-enter="78%"><img src="https://images.unsplash.com/photo-1667878604760-ea68d0fd321f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Y2xhc3NpYyUyMHNwb3J0cyUyMGNhciUyMGdhcmFnZXxlbnwxfDB8fHwxNzkxMzgxMDM5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=650&amp;q=60" alt="An olive 911 alone in a wide concrete garage, seen from above" width="1600" height="1067" loading="lazy"><ul class="work__tags"><li class="m-tag">Wet sanding</li><li class="m-tag">Three-stage</li></ul></figure>
       <h3 class="m-text-4 work__name"><span class="work__mark" aria-hidden="true"></span>1979 911 SC, olive</h3>
       <p class="m-text work__desc">A respray full of orange peel from a previous owner. Flatted, corrected and coated — the reflection now runs straight.</p>
     </article>
   </div>
 </section>
 <!-- studio: a photo of a car in a white room beside a short text and three facts with square markers -->
-<section id="studio" class="studio" data-8b-section="studio">
+<section id="studio" class="studio" data-site-section="studio">
   <div class="studio__grid">
-    <figure class="studio__photo" data-8b-motion="clarify" data-8b-enter="78%"><img src="https://images.unsplash.com/photo-1692260122105-28c26fc3c882?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8c2luZ2xlJTIwY2FyJTIwc3R1ZGlvJTIwbGlnaHRpbmd8ZW58MXwwfHx8MTc5MTM4MTA3NHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=750&amp;q=60" alt="An orange coupé standing alone in a white room lit by ceiling panels" width="1600" height="900" loading="lazy"></figure>
+    <figure class="studio__photo" data-site-motion="clarify" data-site-enter="78%"><img src="https://images.unsplash.com/photo-1692260122105-28c26fc3c882?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8c2luZ2xlJTIwY2FyJTIwc3R1ZGlvJTIwbGlnaHRpbmd8ZW58MXwwfHx8MTc5MTM4MTA3NHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=750&amp;q=60" alt="An orange coupé standing alone in a white room lit by ceiling panels" width="1600" height="900" loading="lazy"></figure>
     <div class="studio__text">
-      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">The studio</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <p class="m-cap" data-site-motion="bracket" data-site-enter="90%" data-site-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">The studio</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
       <h2 class="m-text-2">One car in the studio at a time.</h2>
       <p class="m-text studio__body">The bay at Example Works holds one car. Nothing else is sanded, polished or sprayed in the room while yours is there; the air is filtered, the floor is heated, and the lamps are the colour of a clear afternoon.</p>
-      <ul class="studio__facts" data-8b-items>
+      <ul class="studio__facts" data-site-items>
         <li><span class="studio__marker" aria-hidden="true"></span><span class="m-text">Daylight lamps on three sides of the car</span></li>
         <li><span class="studio__marker" aria-hidden="true"></span><span class="m-text">Coatings cure at a steady 20 °C</span></li>
         <li><span class="studio__marker" aria-hidden="true"></span><span class="m-text">Collection and return within 30 miles</span></li>
@@ -1193,15 +1186,15 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- process: a working week of five day columns, Monday to Friday, with a stack of photos travelling across them (animation: scene:process-week) -->
-<section id="process" class="process" data-8b-section="process">
+<section id="process" class="process" data-site-section="process">
   <div class="process__head">
-    <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Five days</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+    <p class="m-cap" data-site-motion="bracket" data-site-enter="90%" data-site-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Five days</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
     <h2 class="m-text-2 process__title">A working week for one car.</h2>
     <p class="m-text process__intro">A full treatment runs Monday to Friday. At the end of each day you get a photo and the readings, so you know where the car is without having to ask.</p>
   </div>
   <div class="process__track">
     <div class="process__stage">
-      <ol class="process__days" data-8b-items data-8b-fixed="5" data-8b-box="process-m2@section">
+      <ol class="process__days" data-site-items data-site-fixed="5" data-site-box="process-m2@section">
         <li class="process__day">
           <figure class="process__shot"><img src="https://images.unsplash.com/photo-1622329821376-a19fd6002562?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8ZGV0YWlsZXIlMjBpbnNwZWN0aW5nJTIwY2FyJTIwcGFpbnQlMjBsaWdodHxlbnwxfDB8fHwxNzkxMzgxMDQyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=430&amp;q=60" alt="A detailer leaning over a black car with an inspection lamp" width="1600" height="1200" loading="lazy"></figure>
           <p class="m-text-3 process__dow">Monday</p>
@@ -1209,25 +1202,25 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
           <p class="m-text process__text">Lamps, gauge and notes. Every chip, scratch and respray is photographed and agreed with you before we start.</p>
         </li>
         <li class="process__day">
-          <figure class="process__shot" data-8b-box="process-m1@section process-shot"><img src="https://images.unsplash.com/photo-1605164598708-25701594473e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8Y2FyJTIwc25vdyUyMGZvYW0lMjB3YXNofGVufDF8MHx8fDE3OTEzODEwNDF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="A car covered in thick white snow foam inside a wash bay" width="1600" height="1067" loading="lazy"></figure>
+          <figure class="process__shot" data-site-box="process-m1@section process-shot"><img src="https://images.unsplash.com/photo-1605164598708-25701594473e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8Y2FyJTIwc25vdyUyMGZvYW0lMjB3YXNofGVufDF8MHx8fDE3OTEzODEwNDF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="A car covered in thick white snow foam inside a wash bay" width="1600" height="1067" loading="lazy"></figure>
           <p class="m-text-3 process__dow">Tuesday</p>
           <h3 class="m-text-4">Wash and decontaminate</h3>
           <p class="m-text process__text">Snow foam, a two-bucket wash, iron fallout and tar dissolved, then clay on every panel until the paint feels like glass.</p>
         </li>
         <li class="process__day">
-          <figure class="process__shot" data-8b-box="process-m3@section process-shot"><img src="https://images.unsplash.com/photo-1658244546876-d82cbf1a1c9e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Y2FyJTIwcG9saXNoaW5nJTIwbWFjaGluZSUyMGRldGFpbGluZ3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="A polisher pressed to the dark bonnet of a car beside its headlight" width="1600" height="1067" loading="lazy"></figure>
+          <figure class="process__shot" data-site-box="process-m3@section process-shot"><img src="https://images.unsplash.com/photo-1658244546876-d82cbf1a1c9e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Y2FyJTIwcG9saXNoaW5nJTIwbWFjaGluZSUyMGRldGFpbGluZ3xlbnwxfDB8fHwxNzkxMzgxMDE4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="A polisher pressed to the dark bonnet of a car beside its headlight" width="1600" height="1067" loading="lazy"></figure>
           <p class="m-text-3 process__dow">Wednesday</p>
           <h3 class="m-text-4">Correct</h3>
           <p class="m-text process__text">Compound and polish, panel by panel, re-reading the gauge as we go. The day ends with a look under every lamp.</p>
         </li>
         <li class="process__day">
-          <figure class="process__shot" data-8b-box="process-m4@section process-shot"><img src="https://images.unsplash.com/photo-1657658482808-38205fc2e506?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGV0YWlsZXIlMjBpbnNwZWN0aW5nJTIwY2FyJTIwcGFpbnQlMjBsaWdodHxlbnwxfDB8fHwxNzkxMzgxMDQyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="A gloved hand levelling coating on the front of a white car" width="1600" height="1067" loading="lazy"></figure>
+          <figure class="process__shot" data-site-box="process-m4@section process-shot"><img src="https://images.unsplash.com/photo-1657658482808-38205fc2e506?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZGV0YWlsZXIlMjBpbnNwZWN0aW5nJTIwY2FyJTIwcGFpbnQlMjBsaWdodHxlbnwxfDB8fHwxNzkxMzgxMDQyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=490&amp;q=60" alt="A gloved hand levelling coating on the front of a white car" width="1600" height="1067" loading="lazy"></figure>
           <p class="m-text-3 process__dow">Thursday</p>
           <h3 class="m-text-4">Coat</h3>
           <p class="m-text process__text">A panel wipe, then two layers of ceramic, levelled by hand and cured under infrared overnight.</p>
         </li>
         <li class="process__day">
-          <figure class="process__shot" data-8b-box="process-m5@section process-shot"><img src="https://images.unsplash.com/photo-1667159590280-095fe9314f4e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8dmludGFnZSUyMGNhciUyMHN0dWRpb3xlbnwxfDB8fHwxNzkxMzgxMDQwfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=580&amp;q=60" alt="A finished black muscle car gleaming against a dark studio backdrop" width="1600" height="900" loading="lazy"></figure>
+          <figure class="process__shot" data-site-box="process-m5@section process-shot"><img src="https://images.unsplash.com/photo-1667159590280-095fe9314f4e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8dmludGFnZSUyMGNhciUyMHN0dWRpb3xlbnwxfDB8fHwxNzkxMzgxMDQwfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=580&amp;q=60" alt="A finished black muscle car gleaming against a dark studio backdrop" width="1600" height="900" loading="lazy"></figure>
           <p class="m-text-3 process__dow">Friday</p>
           <h3 class="m-text-4">Finish and hand over</h3>
           <p class="m-text process__text">Glass, wheels and cabin, a last look under the lamps, and the keys handed back with the readings and an aftercare kit.</p>
@@ -1238,17 +1231,17 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- reviews: six owner quotes on cards that stand as a descending staircase and level into one row on a sideways track (animation: scene:reviews-stair) -->
-<section id="reviews" class="reviews" data-8b-section="reviews">
+<section id="reviews" class="reviews" data-site-section="reviews">
   <div class="reviews__track-wrap">
-    <div class="reviews__stage" data-8b-box="reviews-m7@section">
+    <div class="reviews__stage" data-site-box="reviews-m7@section">
       <div class="reviews__head">
         <div class="reviews__head-text">
-          <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Owners</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+          <p class="m-cap" data-site-motion="bracket" data-site-enter="90%" data-site-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Owners</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
           <h2 class="m-text-2">Owners, in their words.</h2>
         </div>
         <a class="m-link" href="#contact"><span class="m-link__label">Book an inspection</span></a>
       </div>
-      <ul class="reviews__track" data-8b-items data-8b-box="reviews-m6@section" data-8b-fixed="6">
+      <ul class="reviews__track" data-site-items data-site-box="reviews-m6@section" data-site-fixed="6">
         <li class="reviews__card">
           <blockquote><p class="m-text-4 reviews__quote">“I had been told the paint on my 911 was too thin to touch. They measured it, showed me the numbers and found a way. It looks like 1989 again.”</p></blockquote>
           <p class="reviews__who"><span class="m-text">Daniel Okafor</span><span class="m-text-3">1989 911 Carrera</span></p>
@@ -1278,13 +1271,13 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- faq: six questions in native details elements beside a heading -->
-<section id="faq" class="faq" data-8b-section="faq">
+<section id="faq" class="faq" data-site-section="faq">
   <div class="faq__grid">
     <div class="faq__head">
-      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Questions</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <p class="m-cap" data-site-motion="bracket" data-site-enter="90%" data-site-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Questions</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
       <h2 class="m-text-2">What owners ask before booking.</h2>
     </div>
-    <div class="faq__list" data-8b-items>
+    <div class="faq__list" data-site-items>
       <details class="faq__item">
         <summary class="faq__q"><span class="m-text-4">How long will you have my car?</span><span class="faq__sign" aria-hidden="true"></span></summary>
         <p class="m-text faq__a">Five working days for a full treatment, one to three for a single one. We agree the dates at the inspection and keep them.</p>
@@ -1314,12 +1307,12 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- aftercare: a sage-ground statement with three rules, a maintenance wash offer and a photo of a towel on a bonnet (animation: scene:aftercare-haze) -->
-<section id="aftercare" class="care" data-8b-section="aftercare">
+<section id="aftercare" class="care" data-site-section="aftercare">
   <div class="care__grid">
     <div class="care__text">
-      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Aftercare</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
-      <h2 class="m-text-2 care__statement" data-8b-split="words">A coating is not armour. Wash it gently, dry it softly, and the gloss you collected is the gloss you keep.</h2>
-      <ul class="care__rules" data-8b-items>
+      <p class="m-cap" data-site-motion="bracket" data-site-enter="90%" data-site-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Aftercare</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <h2 class="m-text-2 care__statement" data-site-split="words">A coating is not armour. Wash it gently, dry it softly, and the gloss you collected is the gloss you keep.</h2>
+      <ul class="care__rules" data-site-items>
         <li><span class="care__marker" aria-hidden="true"></span><span class="m-text">Two buckets, a clean mitt, never a brush.</span></li>
         <li><span class="care__marker" aria-hidden="true"></span><span class="m-text">Rinse before you touch; dry with a plush towel.</span></li>
         <li><span class="care__marker" aria-hidden="true"></span><span class="m-text">Bring it back once a year — the check is free.</span></li>
@@ -1334,14 +1327,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- contact: booking form beside the studio details: address, hours, phone, email -->
-<section id="contact" class="contact" data-8b-section="contact">
+<section id="contact" class="contact" data-site-section="contact">
   <div class="contact__grid">
     <div class="contact__head">
-      <p class="m-cap" data-8b-motion="bracket" data-8b-enter="90%" data-8b-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Book an inspection</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
+      <p class="m-cap" data-site-motion="bracket" data-site-enter="90%" data-site-box="motion-bracket"><span class="m-cap__bracket" aria-hidden="true">[</span><span class="m-cap__label">Book an inspection</span><span class="m-cap__bracket" aria-hidden="true">]</span></p>
       <h2 class="m-text-2">Forty minutes under the lamps.</h2>
       <p class="m-text">The inspection is free. You leave with paint readings, photos of anything we find and a fixed price. Tell us about the car and we will call to agree a time.</p>
     </div>
-    <form data-8b-placeholder="form" class="contact__form" action="#" method="post">
+    <form data-site-placeholder="form" class="contact__form" action="#" method="post">
       <label class="m-field"><span class="m-field__label">Name</span><input class="m-field__input" name="name" type="text" autocomplete="name" required></label>
       <label class="m-field"><span class="m-field__label">Phone</span><input class="m-field__input" name="phone" type="tel" autocomplete="tel"></label>
       <label class="m-field"><span class="m-field__label">Email</span><input class="m-field__input" name="email" type="email" autocomplete="email"></label>
@@ -1357,15 +1350,15 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     <dl class="contact__info">
       <div><dt class="m-text-3">Studio</dt><dd class="m-text">Unit 4, Example Works<br>Ancoats, Manchester M4 0ZZ</dd></div>
       <div><dt class="m-text-3">Hours</dt><dd class="m-text">Monday to Friday, 8:00–18:00<br>Saturday by appointment</dd></div>
-      <div><dt class="m-text-3">Phone</dt><dd><a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000"><span class="m-link__label">0161 000 0000</span></a></dd></div>
-      <div><dt class="m-text-3">Email</dt><dd><a data-8b-placeholder="email" class="m-link" href="mailto:studio@vernis.example"><span class="m-link__label">studio@vernis.example</span></a></dd></div>
+      <div><dt class="m-text-3">Phone</dt><dd><a data-site-placeholder="phone" class="m-link" href="tel:+441610000000"><span class="m-link__label">0161 000 0000</span></a></dd></div>
+      <div><dt class="m-text-3">Email</dt><dd><a data-site-placeholder="email" class="m-link" href="mailto:studio@vernis.example"><span class="m-link__label">studio@vernis.example</span></a></dd></div>
     </dl>
   </div>
 </section>
 </main>
 
 <!-- footer: footer with the wordmark across the width, address, hours, contact, page links and legal lines (animation: scene:footer-mark) -->
-<footer id="footer" class="footer" data-8b-section="footer">
+<footer id="footer" class="footer" data-site-section="footer">
   <div class="footer__mark-box">
     <p class="m-text-5 footer__mark" style="--len:6" aria-hidden="true">Vernis</p>
   </div>
@@ -1380,8 +1373,8 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     </div>
     <div class="footer__col">
       <p class="m-text-3">Contact</p>
-      <a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000"><span class="m-link__label">0161 000 0000</span></a>
-      <a data-8b-placeholder="email" class="m-link" href="mailto:studio@vernis.example"><span class="m-link__label">studio@vernis.example</span></a>
+      <a data-site-placeholder="phone" class="m-link" href="tel:+441610000000"><span class="m-link__label">0161 000 0000</span></a>
+      <a data-site-placeholder="email" class="m-link" href="mailto:studio@vernis.example"><span class="m-link__label">studio@vernis.example</span></a>
     </div>
     <div class="footer__col">
       <p class="m-text-3">Pages</p>
@@ -1390,20 +1383,20 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <a class="m-link" href="#contact"><span class="m-link__label">Book</span></a>
     </div>
     <div class="footer__legal">
-      <p class="m-text-3">© 2026 Vernis Detail Studio Ltd · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+      <p class="m-text-3">© 2026 Vernis Detail Studio Ltd</p>
       <p class="m-text-3">Registered in England, no. 00000000</p>
     </div>
   </div>
 </footer>
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1418,17 +1411,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1446,15 +1439,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1494,8 +1487,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1507,11 +1500,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1558,22 +1551,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1584,10 +1577,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1596,14 +1589,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
